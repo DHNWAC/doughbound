@@ -1,0 +1,14 @@
+{
+  "name": "doughbound",
+  "private": true,
+  "scripts": {
+    "check": "node tools/catalogue.cjs",
+    "sync": "node tools/catalogue.cjs --sync",
+    "test": "node --test tests/sums.cjs && node --test --test-concurrency=4 tests/app.cjs tests/web.cjs",
+    "build": "python tools/build.py"
+  },
+  "version": "2.0.0",
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}

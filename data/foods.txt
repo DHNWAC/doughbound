@@ -1,0 +1,166 @@
+# The ingredient book. One line per ingredient. Edit here, then run: node tools/catalogue.cjs --sync
+# name | aisle | usable grams in a pack | price AUD | kcal protein carbs fat sodium-mg sugars saturated fibre (per 100 g) | flags | stage | what to do with it | swaps
+# flags: p pork, m other meat, f fish, s shellfish, d dairy, r usually made with animal rennet, e egg, n nuts, z sesame, g gluten, h hot, b honey, a alcohol, ? contents change by brand
+# stage: dough, base (spread first), top (goes in the oven), after (add once it is out)
+Caputo Pizzeria | Flour | 1000 | 4.5 | 353 12.5 72 1.2 4 1 0.3 3 | g | dough | |
+Lighthouse Tipo 00 | Flour | 1000 | 4.5 | 353 11 73 1.4 3 1 0.3 3 | g | dough | |
+Bread flour | Flour | 1000 | 2.6 | 356 12 72 1.4 3 0.6 0.3 3.5 | g | dough | |
+Wholemeal flour | Flour | 1000 | 2.4 | 338 12.5 61 2.2 3 1.5 0.4 11 | g | dough | |
+Plain flour | Flour | 1000 | 1.4 | 350 10 73 1.2 3 0.7 0.2 3.5 | g | dough | |
+Semolina | Flour | 500 | 2.2 | 348 11.5 70 1.4 3 1 0.3 4 | g | dough | |
+Water | Tap | 1000 | 0 | 0 0 0 0 0 0 0 0 | | dough | |
+Salt | Pantry | 500 | 1.6 | 0 0 0 0 38800 0 0 0 | | dough | |
+Instant dry yeast | Baking | 56 | 2.8 | 325 40 41 8 51 0 1 27 | | dough | |
+Active dry yeast | Baking | 100 | 5 | 325 40 41 7.6 51 0 1 27 | | dough | |
+Fresh yeast | Baking | 100 | 2 | 105 8.4 18 1.9 30 0 0.2 8 | | dough | |
+Starter | Baking | 1000 | 2.25 | 177 6.2 36 0.6 2 0.5 0.1 1.5 | g | dough | |
+Olive oil | Pantry | 460 | 9 | 884 0 0 100 0 0 14 0 | | base | Drizzle a thin thread from the centre out. |
+Tomato sauce | Pantry | 400 | 2.3 | 26 1.2 4 0.2 110 3.7 0.03 1 | | base | Crush by hand, season with a pinch of salt, and use it cold. Spread from the centre in a spiral and stop 2 cm short of the edge. |
+White sauce | Sauces | 300 | 4.5 | 160 3 7 13.5 450 3 8 0.3 | dg? | base | Loosen with a spoon of milk if it is stiff, then spread it thinly. It bubbles hard, so keep it off the rim. | Cream
+Vodka sauce | Sauces | 400 | 6.5 | 95 1.8 7 6.5 420 5 3.2 1.2 | da? | base | Simmer until it holds a line behind the spoon. Use it cool. | Tomato sauce
+Pesto | Sauces | 190 | 4.5 | 430 5 5 43 900 2 7 2 | drn? | base | Loosen with a little olive oil. A thin smear is enough because it burns before it bakes. |
+BBQ sauce | Sauces | 500 | 3.5 | 170 0.8 41 0.3 900 36 0.1 0.6 | ? | base | Spread it thinly. The sugar catches fast, so turn early. |
+Garlic sauce | Sauces | 250 | 4.5 | 330 1.2 8 33 750 4 3 0.4 | e? | base | Spread a thin film and keep it off the rim. | Garlic butter
+Garlic butter | Sauces | 125 | 3.6 | 690 1 2 76 500 0.5 49 0.3 | d? | base | Soften and dot it over the stretched dough. | Olive oil
+Buffalo sauce | Sauces | 250 | 5 | 90 0.8 6 7 2100 2 1 0.8 | h? | base | Toss it through the chicken first, then use what is left as a light base. | Hot sauce
+Satay sauce | Sauces | 250 | 4.2 | 230 6 17 15 900 12 4 2 | nh? | base | Thin with a spoon of water so it spreads. It contains peanuts. |
+Peri peri | Sauces | 250 | 4.5 | 90 0.8 9 5.5 1500 6 0.7 1 | h? | base | Marinate the chicken in half and drizzle the rest over. | Hot sauce
+Tandoori paste | Sauces | 270 | 4.5 | 170 2.6 13 11 2500 5 1.2 4 | h? | base | Stir two parts paste into one part yoghurt and coat the cooked chicken. |
+Hoisin sauce | Sauces | 250 | 3.5 | 220 3 45 3 1700 36 0.5 1.5 | gz? | base | Use a thin smear. It is sweet and very salty. | BBQ sauce
+Sweet chilli sauce | Sauces | 300 | 3.2 | 225 0.4 55 0.2 900 50 0 0.8 | h | base | Brush it on thinly, or save half for after the bake. |
+Chipotle | Sauces | 220 | 4.8 | 120 1.5 14 5.5 1200 8 0.8 3 | h? | base | Mash the chillies to a paste and stir a little into the base sauce. | Hot sauce
+Mustard | Sauces | 200 | 3 | 140 7 7 9 1900 4 0.6 4 | ? | base | Whisk a little into the base. |
+Cream | Dairy | 300 | 2.8 | 340 2 3 36 32 3 23 0 | d | base | Reduce by a third in a small pan, then cool. Straight cream makes the centre soggy. | White sauce
+Mascarpone | Dairy | 250 | 5 | 415 4 4 43 45 4 28 0 | d | base | Beat until soft and spread or dot in small spoonfuls. | Cream cheese
+Sour cream | Dairy | 200 | 2.3 | 340 2.4 3.5 35 40 3.4 23 0 | d | after | Dollop on after baking. | Yoghurt
+Mozzarella | Cheese | 350 | 5.29 | 300 23 2 22 520 1 14 0 | d | top | Tear or coarsely grate, straight from the fridge. | Fior di latte, Bocconcini
+Fior di latte | Cheese | 125 | 6.9 | 270 21 2 20 370 1 13 0 | d | top | Tear into strips and drain on paper towel for at least 30 minutes. | Bocconcini, Mozzarella
+Bocconcini | Cheese | 220 | 3.99 | 250 18 1.5 19 220 1 12.5 0 | d | top | Tear and drain on paper towel for at least 30 minutes. | Fior di latte, Mozzarella
+Smoked mozzarella | Cheese | 200 | 7 | 300 22 2 22.5 600 1 14 0 | d | top | Tear into small pieces. A little goes a long way. | Mozzarella
+Cheese blend | Cheese | 500 | 7.5 | 380 25 2 30 650 0.5 19.5 0 | d? | top | Scatter thinly. Pre-grated cheese browns fast. | Mozzarella
+Provolone | Cheese | 200 | 7 | 360 26 2 28 880 0.5 17 0 | dr | top | Slice thinly and lay it under the other toppings. | Mozzarella
+Fontina | Cheese | 200 | 11 | 380 25 1 31 750 0.5 19 0 | dr | top | Cut into thin slivers so it melts in time. | Provolone, Mozzarella
+Taleggio | Cheese | 200 | 13 | 315 19 0.5 26 870 0.5 18 0 | dr | top | Cut off the rind and tear into small lumps. | Fontina
+Gouda | Cheese | 200 | 6.5 | 365 25 1 29 800 0.5 18.5 0 | d | top | Grate coarsely. | Provolone
+Cheddar | Cheese | 250 | 5 | 410 24.5 0.5 34 690 0.3 22 0 | d | top | Grate coarsely and mix with the mozzarella so it does not go oily. |
+Parmesan | Cheese | 200 | 9.5 | 420 36 0.5 30.5 720 0 19.5 0 | dr | top | Grate finely over the base before the other cheese. | Grana Padano, Pecorino
+Grana Padano | Cheese | 200 | 9 | 398 33 0 29.5 600 0 18.5 0 | dr | top | Grate finely over the base before the other cheese. | Parmesan
+Pecorino | Cheese | 200 | 10.5 | 395 27 0.5 32 1600 0.3 21 0 | dr | top | Grate finely. It is salty, so skip extra salt. | Parmesan
+Gorgonzola | Cheese | 150 | 7.5 | 340 19 0.5 29 700 0.3 19.5 0 | dr | top | Pinch into pieces the size of a pea and keep them apart. | Blue cheese
+Blue cheese | Cheese | 100 | 5 | 350 20 0.5 30 1100 0.3 20 0 | dr | top | Pinch into pieces the size of a pea and keep them apart. | Gorgonzola
+Feta | Cheese | 200 | 4.8 | 275 16 1 23 1050 0.7 15 0 | d | top | Crumble into chunks. It softens but does not melt. | Goat cheese
+Goat cheese | Cheese | 120 | 6 | 270 17 1.5 22 480 1 15 0 | d | top | Pinch into small pieces. It softens but does not melt. | Feta
+Ricotta | Cheese | 375 | 4.5 | 145 9.5 3.5 10.5 190 3 6.8 0 | d | top | Season, then drop on small spoonfuls. Drain it first if it is wet. |
+Cream cheese | Cheese | 250 | 4.5 | 335 7.5 3 32.5 380 3 21 0 | d | top | Drop on small pieces straight from the fridge. | Ricotta
+Burrata | Cheese | 125 | 6.5 | 290 14 2 25 280 1 16.5 0 | d | after | Take it out of the fridge an hour before. Tear it over the pizza once it is baked. | Stracciatella
+Stracciatella | Cheese | 200 | 9 | 290 11 2 26 260 1.5 17.5 0 | d | after | Take it out of the fridge an hour before. Spoon it on after baking. | Burrata
+Butter | Dairy | 250 | 4.3 | 720 0.6 0.6 81 550 0.6 53 0 | d | base | Brown it gently in a small pan and brush it on. | Olive oil
+Yoghurt | Dairy | 500 | 4.5 | 95 5 5 6 55 5 3.8 0 | d | after | Stir with a pinch of salt and drizzle on after baking. | Sour cream
+Egg | Dairy | 600 | 6.8 | 140 12.6 0.7 9.7 135 0.5 2.9 0 | e | top | Crack it into a cup and slide it into the centre halfway through the bake. The white must be fully set. |
+Pepperoni | Deli | 100 | 4.5 | 450 21 2 40 1550 1 15 0 | p? | top | Lay on top of the cheese so the edges cup and crisp. | Salami, Beef pepperoni
+Beef pepperoni | Deli | 100 | 5.5 | 400 21 3 34 1500 1 14 0 | m? | top | Lay on top of the cheese so the edges crisp. | Pepperoni
+Salami | Deli | 100 | 4.5 | 410 23 1.5 35 1600 0.8 13 0 | p? | top | Lay on in single slices, on top of the cheese. | Spicy salami, Pepperoni
+Spicy salami | Deli | 100 | 4.8 | 415 22 2 36 1650 0.8 13.5 0 | ph? | top | Lay on in single slices, on top of the cheese. | Salami, Pepperoni
+Chorizo | Deli | 250 | 6.5 | 370 19 3 31 1250 1 11.5 0.5 | ph? | top | Slice thinly and brown it in a dry pan first. Drain off the oil. | Spicy salami
+Nduja | Deli | 100 | 8 | 540 13 2 54 1700 1 19 0 | ph | top | Pinch off small pieces and dot them around. It melts into the sauce. | Spicy salami
+Sausage | Meat | 500 | 8 | 260 14.5 3 21 720 0.5 8 0.5 | p? | top | Squeeze out of the casing in small pieces and cook them right through in a pan. Drain. | Beef sausage
+Beef sausage | Meat | 500 | 7 | 240 14 5 18.5 700 0.5 8 0.8 | mg? | top | Squeeze out of the casing in small pieces and cook them right through in a pan. Drain. | Sausage
+Bacon | Meat | 200 | 5 | 250 16 1 20 1150 0.5 7.5 0 | p | top | Cook until the fat runs but it still bends. Drain on paper towel. | Pancetta
+Pancetta | Deli | 100 | 5.5 | 330 16 0.5 29.5 1700 0.3 11 0 | p | top | Use thin slices raw. Fry thick pieces first. | Bacon
+Guanciale | Deli | 150 | 11 | 600 10 0 62 1600 0 23 0 | p | top | Render thin strips in a cold pan until golden at the edges. | Pancetta
+Ham | Deli | 100 | 3 | 110 17.5 1.5 3.5 1150 1 1.2 0 | p | top | Tear into loose folds and tuck some under the cheese so it does not dry out. | Chicken ham
+Chicken ham | Deli | 100 | 3.5 | 110 17 3 3 1000 1 0.9 0 | m? | top | Tear into loose folds and tuck some under the cheese. | Ham
+Prosciutto | Deli | 100 | 5.5 | 235 27.5 0.3 14 2200 0.3 5 0 | p | after | Drape on cold slices as soon as the pizza is out. | Speck
+Speck | Deli | 100 | 6 | 270 27 0.5 18 1900 0.3 6.5 0 | p | after | Drape on thin slices as soon as the pizza is out. | Prosciutto
+Mortadella | Deli | 100 | 3 | 290 15 3 25 1000 1 8.5 0 | pn? | after | Fold thin slices loosely onto the hot pizza. Some brands contain pistachio. | Ham
+Capicola | Deli | 100 | 6 | 270 25 1 18.5 1750 0.5 6.5 0 | p | top | Lay on in thin slices. | Prosciutto
+Pork | Meat | 500 | 8 | 210 26 0 12 65 0 4.2 0 | p | top | Cook it fully, slice thinly and scatter while still juicy. | Pulled pork
+Pulled pork | Meat | 500 | 13 | 190 19 8 9 550 7 3.3 0.3 | p? | top | Warm it and drain off the extra sauce. | Pork
+Chicken | Meat | 500 | 7.5 | 165 30 0 4.5 70 0 1.2 0 | m | top | Cook it right through first (75°C in the thickest part), then shred. Raw chicken will not cook in a 90 second bake. |
+Beef | Meat | 500 | 8.5 | 230 25 0 14 75 0 5.8 0 | m | top | Brown in small crumbles until cooked through. Drain. | Lamb
+Lamb | Meat | 500 | 13 | 235 26 0 14 75 0 6 0 | m | top | Cook, rest and slice thinly across the grain. | Beef
+Meatballs | Meat | 400 | 9 | 215 15 7 14 550 1.5 5.8 0.8 | mpg? | top | Bake until cooked through, then halve them so they sit flat. Many packs mix beef and pork. | Beef
+Prawns | Seafood | 500 | 16 | 90 20 0 0.9 380 0 0.2 0 | s | top | Peel, devein and pat very dry. Toss in oil and garlic. Sear 30 seconds a side, then let the oven finish them. They are done when curled and opaque. | Calamari
+Clams | Seafood | 200 | 9 | 90 15 4 1.2 500 0 0.3 0 | s | top | Steam until they open, take most out of the shell and drain. Throw out any that stay shut. | Mussels
+Mussels | Seafood | 300 | 7 | 105 16 4.5 2.7 400 0 0.6 0 | s | top | Steam until they open, take out of the shell and drain. Throw out any that stay shut. | Clams
+Calamari | Seafood | 400 | 10 | 85 16.5 2 1.3 250 0 0.4 0 | s | top | Slice thinly, pat dry and flash fry for 45 seconds. | Prawns
+Octopus | Seafood | 300 | 12 | 125 22 3 1.8 400 0 0.4 0 | s | top | Use it already cooked and tender. Slice thinly. | Calamari
+Seafood | Seafood | 500 | 10 | 85 15.5 2.5 1.3 420 0 0.3 0 | sf? | top | Thaw overnight, cook it in a hot pan, then drain very well. A frozen mix releases a lot of water. | Prawns
+Salmon | Seafood | 100 | 7 | 185 22 0.5 10.5 1100 0.5 2 0 | f | after | Lay cold-smoked slices on after baking. |
+Anchovies | Pantry | 45 | 4 | 200 25 0 11 5500 0 2.3 0 | f | top | Drain, tear in half and space them out. Skip any extra salt. | Capers
+Tomato | Vegetables | 500 | 3.8 | 18 0.9 2.8 0.2 5 2.7 0 1.3 | | top | Slice thinly, salt for 10 minutes and pat dry. | Cherry tomato
+Cherry tomato | Vegetables | 250 | 3.5 | 20 0.9 3.2 0.2 5 3 0 1.4 | | top | Halve them and place cut side up. | Tomato
+Sun-dried tomato | Pantry | 180 | 4.5 | 210 5 20 12 700 16 1.6 6 | ? | top | Drain off the oil and slice into strips. | Cherry tomato
+Capsicum | Vegetables | 250 | 2.8 | 28 1 4.5 0.3 3 4.3 0 1.9 | | top | Char the skin over a flame or under the grill, steam in a covered bowl, peel and slice into ribbons. |
+Eggplant | Vegetables | 350 | 2.8 | 24 1 3 0.2 3 3 0 3 | | top | Slice 5 mm thick, salt for 20 minutes, pat dry and roast with oil at 220°C until soft and golden. |
+Zucchini | Vegetables | 400 | 2.4 | 16 1.2 1.7 0.3 3 1.7 0.1 1.2 | | top | Shave into ribbons, salt for 10 minutes and squeeze dry. |
+Mushrooms | Vegetables | 200 | 3.2 | 25 3 1.5 0.3 6 0.3 0 1.8 | | top | Slice thinly and fry hard in a dry pan until they stop releasing water. |
+Onion | Vegetables | 1000 | 2.7 | 36 1.4 6.5 0.1 5 5 0 1.6 | | top | Slice paper thin. | Red onion
+Red onion | Vegetables | 500 | 2.4 | 36 1.2 6.8 0.1 4 5.5 0 1.6 | | top | Slice paper thin. For less bite, soak in cold water for 10 minutes. | Onion
+Caramelised onion | Pantry | 250 | 4.5 | 150 1 32 2 200 28 0.3 1.8 | | top | Cook sliced onions slowly with oil and salt for 40 minutes, or use a jar. | Red onion
+Green onion | Vegetables | 120 | 2.5 | 27 1.7 4 0.3 14 2.5 0 2.3 | | after | Slice finely and scatter at the end. | Onion
+Leek | Vegetables | 250 | 2.8 | 31 1.6 4.5 0.3 13 3.5 0 2.4 | | top | Slice, wash out the grit and soften in butter. | Onion
+Garlic | Vegetables | 50 | 1.6 | 130 6 24 0.4 12 1.5 0.1 5 | | top | Slice paper thin and coat in oil so it does not scorch. |
+Roast potato | Vegetables | 1000 | 3.5 | 110 2.2 18 3 10 1 0.4 2 | | top | Slice 2 mm thick, soak, dry and toss in oil. Bake at 200°C until just tender. |
+Pumpkin | Vegetables | 900 | 3.2 | 45 1.6 8.5 0.4 2 5 0.1 1.8 | | top | Roast 1 cm cubes at 220°C until browned at the edges. | 
+Sweetcorn | Vegetables | 420 | 1.8 | 90 3 15 1.4 180 5 0.2 2.6 | | top | Drain well and char in a dry pan. |
+Spinach | Vegetables | 120 | 2.8 | 20 2.6 0.8 0.4 60 0.6 0.1 2.4 | | top | Wilt in a hot pan, then squeeze out every drop of water. | Kale
+Kale | Vegetables | 200 | 3.5 | 38 3.3 3.5 0.9 35 1.5 0.1 3.8 | | top | Strip from the stems and rub with oil. Keep it under a little cheese so it crisps without burning. | Spinach
+Rocket | Vegetables | 120 | 2.8 | 22 2.6 1.8 0.6 25 1.5 0.1 1.6 | | after | Dress with a few drops of oil and lemon and pile on after baking. |
+Broccoli | Vegetables | 350 | 2.6 | 31 3.8 1.5 0.4 20 1.3 0.1 3.8 | | top | Cut small, blanch for 1 minute, drain and dry well. | Cauliflower
+Cauliflower | Vegetables | 700 | 4 | 24 2.2 2.2 0.2 20 2 0 2 | | top | Cut small and roast until browned at the edges. | Broccoli
+Asparagus | Vegetables | 160 | 3 | 20 2.4 1.4 0.1 2 1.4 0 1.7 | | top | Slice on an angle, or shave thick spears lengthways. | Broccoli
+Sprouts | Vegetables | 400 | 4 | 40 3.8 3 0.4 20 2.5 0.1 4 | | top | Shred finely and toss in oil. | Kale
+Fennel | Vegetables | 350 | 3.5 | 22 1 3 0.2 40 3 0 2.5 | | top | Shave paper thin and toss with lemon. |
+Celery | Vegetables | 600 | 3.5 | 13 0.6 1.3 0.1 85 1.2 0 1.5 | | after | Slice thinly and scatter at the end for crunch. |
+Carrot | Vegetables | 1000 | 2 | 35 0.8 6 0.2 45 5 0 3 | | after | Shave into ribbons and dress lightly. |
+Artichoke | Pantry | 170 | 4.5 | 60 1.8 4 3.5 450 1 0.5 3.5 | | top | Drain, quarter and pat dry. |
+Olives | Pantry | 200 | 3.5 | 170 1.2 2 17 1500 0.2 2.6 3 | | top | Drain and tear in half. Check for stones. | Black olives, Green olives
+Black olives | Pantry | 200 | 3.5 | 170 1.2 2 17 1400 0.2 2.6 3 | | top | Drain and tear in half. Check for stones. | Olives
+Green olives | Pantry | 200 | 3.5 | 150 1.2 1.5 15 1600 0.2 2.2 3 | | top | Drain and tear in half. Check for stones. | Olives
+Capers | Pantry | 100 | 2.8 | 28 2 2 0.6 2400 0.4 0.2 3 | | top | Rinse and pat dry. | Olives
+Pickles | Pantry | 350 | 4 | 20 0.5 3.5 0.2 800 2.5 0 1 | | top | Slice thinly and pat very dry. |
+Kimchi | Pantry | 350 | 6.5 | 30 1.8 3.5 0.6 750 2 0.1 2 | f h? | top | Squeeze dry and chop. Many brands contain fish sauce or shrimp. |
+Jalapeño | Pantry | 180 | 3 | 27 1 3 0.5 1100 2 0.1 2.5 | h | top | Drain well if pickled. Slice thinly if fresh. | Chilli
+Chilli | Vegetables | 50 | 2.5 | 40 1.9 6 0.4 9 5 0 1.5 | h | top | Slice finely. Wash your hands before touching the dough. | Jalapeño
+Hot sauce | Pantry | 150 | 4 | 25 1 3 0.7 2300 1 0.1 0.7 | h | after | Shake on a few drops after baking. | Chilli
+Basil | Herbs | 25 | 3 | 25 3.1 1 0.6 4 0.3 0 1.6 | | after | Tear by hand at the last moment. For a softer flavour, tuck half under the cheese before baking. |
+Oregano | Herbs | 12 | 2 | 265 9 27 4.3 25 4 1.5 42 | | top | Rub dried oregano between your palms over the sauce. |
+Rosemary | Herbs | 20 | 3 | 130 3.3 7 5.9 26 0 2.8 14 | | top | Strip the needles and coat in oil. | Thyme
+Thyme | Herbs | 20 | 3 | 100 5.6 10 1.7 9 0 0.5 14 | | top | Strip the leaves over the pizza before baking. | Rosemary
+Sage | Herbs | 20 | 3 | 110 4 8 3.5 10 0 2 14 | | top | Coat the leaves in oil so they crisp. | Rosemary
+Parsley | Herbs | 25 | 3 | 36 3 3 0.8 56 0.9 0.1 3.3 | | after | Chop just before serving. | Basil
+Coriander | Herbs | 25 | 3 | 23 2.1 0.9 0.5 46 0.9 0 2.8 | | after | Pick the leaves and scatter after baking. | Parsley
+Dill | Herbs | 20 | 3 | 43 3.5 5 1.1 61 0 0.1 2.1 | | after | Snip over the pizza after baking. | Parsley
+Fennel seed | Herbs | 30 | 2.2 | 345 15.8 12 14.9 88 0 0.5 40 | | top | Toast in a dry pan and crush lightly. |
+Lemon | Fruit | 60 | 0.9 | 22 1.1 2 0.3 2 1.8 0 2.8 | | after | Grate the zest over, then add a small squeeze of juice. | Lime
+Lime | Fruit | 45 | 0.9 | 22 0.7 2 0.2 2 1.7 0 2.8 | | after | Squeeze over just before eating. | Lemon
+Pineapple | Fruit | 270 | 2.2 | 52 0.5 12 0.1 1 11 0 1.4 | | top | Drain, pat dry and char in a hot pan so it does not leak. |
+Apple | Fruit | 400 | 2.2 | 52 0.3 12 0.1 1 10.5 0 2.2 | | top | Slice paper thin and toss in lemon. | Pear
+Pear | Fruit | 400 | 2.4 | 55 0.4 12.5 0.1 1 9.5 0 3 | | top | Slice paper thin and toss in lemon. | Apple
+Peach | Fruit | 300 | 3 | 40 0.9 8.5 0.1 1 8.3 0 1.5 | | top | Cut into thin wedges and char in a hot pan. | Pear
+Fig | Fruit | 200 | 5 | 65 0.9 14 0.3 1 13 0.1 2.9 | | top | Quarter ripe figs, or dot on small spoonfuls of fig jam. |
+Grapes | Fruit | 500 | 4.5 | 68 0.6 15.5 0.2 2 15.5 0 0.9 | | top | Halve them and place cut side up. | Fig
+Banana | Fruit | 600 | 2.4 | 89 1.2 20 0.3 1 13 0.1 2.2 | | after | Slice on after baking. |
+Cranberry | Pantry | 170 | 3 | 310 0.2 76 1.2 5 68 0.1 5 | | after | Scatter dried cranberries on at the end, because they burn. |
+Avocado | Fruit | 150 | 2 | 165 1.9 1 17 5 0.5 3.8 5 | | after | Slice and season after baking. |
+Honey | Pantry | 500 | 7.5 | 325 0.3 82 0 10 82 0 0 | b | after | Drizzle on while the pizza is hot. | Maple syrup
+Hot honey | Pantry | 340 | 11 | 315 0.3 79 0 20 78 0 0 | bh | after | Drizzle on while the pizza is hot. | Honey
+Maple syrup | Pantry | 250 | 8 | 265 0 67 0 10 61 0 0 | | after | Drizzle on while the pizza is hot. | Honey
+Balsamic | Pantry | 250 | 4.5 | 180 0.5 42 0 40 38 0 0 | | after | Use a thick glaze and make thin lines. |
+Truffle oil | Pantry | 100 | 9 | 884 0 0 100 0 0 14 0 | ? | after | A few drops only, once it is out. Heat kills the aroma. | Olive oil
+Aioli | Sauces | 250 | 4.5 | 600 1 4 65 650 2.5 6 0.2 | e? | after | Drizzle thin lines after baking. | Garlic sauce
+Ranch | Sauces | 250 | 4.5 | 390 1.3 7 40 850 4 4.5 0.2 | de? | after | Drizzle thin lines after baking. | Aioli
+Pistachios | Nuts | 100 | 6 | 570 20 18 46 5 7.5 5.7 10 | n | after | Toast lightly, cool and chop. | Almonds, Pine nuts
+Almonds | Nuts | 200 | 4.5 | 600 21 5 52 2 4.5 4 11 | n | after | Toast lightly and chop. | Pine nuts
+Pine nuts | Nuts | 100 | 8 | 690 14 5 68 2 3.6 4.9 5 | n | after | Toast in a dry pan until golden. Watch them closely. | Almonds
+Walnuts | Nuts | 150 | 5 | 690 15 4 65 2 2.6 6.1 6.7 | n | after | Toast lightly and break up by hand. | Almonds
+Cashews | Nuts | 150 | 4.5 | 585 18 24 46 12 6 9 4 | n | after | Toast lightly and chop. | Peanuts
+Peanuts | Nuts | 200 | 2.5 | 590 25 10 49 10 4.5 7 8.5 | n | after | Chop roughly and scatter. | Cashews
+Sesame | Nuts | 100 | 2.5 | 600 20 5 53 15 0.3 7.5 12 | z | after | Toast until golden and scatter. |
+Breadcrumbs | Pantry | 200 | 3 | 370 12 70 4 500 4 0.7 4 | g? | after | Fry in olive oil until golden and scatter for crunch. |
+Macaroni | Pantry | 500 | 1.6 | 155 5.5 30 0.9 3 0.6 0.2 1.8 | g? | top | Cook until just firm, drain and toss in the sauce so it does not dry out. Weights are for cooked pasta. |
+Black beans | Pantry | 250 | 1.6 | 115 7.5 14 0.6 230 0.5 0.1 7.5 | | top | Rinse, drain and mash half of them. |
+Biscoff | Pantry | 400 | 5.5 | 580 3 57 38 400 37 7.6 0.8 | g? | base | Bake the base plain, then spread it while warm. |
+Hazelnut spread | Pantry | 400 | 6 | 540 6 57.5 31 40 56 10.6 3.5 | dn? | base | Bake the base plain, then spread it while warm. |
+Vodka | Pantry | 700 | 42 | 220 0 0 0 1 0 0 0 | a | base | |

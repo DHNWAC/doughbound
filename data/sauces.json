@@ -1,0 +1,220 @@
+[
+  [
+    "Quick tomato",
+    400,
+    [
+      [
+        "Tomato sauce",
+        395
+      ],
+      [
+        "Salt",
+        4
+      ],
+      [
+        "Oregano",
+        1
+      ]
+    ],
+    "Crush the tomatoes gently. Fold in salt and oregano."
+  ],
+  [
+    "Hot honey",
+    110,
+    [
+      [
+        "Honey",
+        100
+      ],
+      [
+        "Chilli",
+        4
+      ],
+      [
+        "Lemon",
+        6
+      ]
+    ],
+    "Warm honey gently. Stir in chilli and finish with lemon."
+  ],
+  [
+    "Basil pesto",
+    145,
+    [
+      [
+        "Basil",
+        40
+      ],
+      [
+        "Pine nuts",
+        20
+      ],
+      [
+        "Olive oil",
+        60
+      ],
+      [
+        "Garlic",
+        5
+      ],
+      [
+        "Parmesan",
+        20
+      ]
+    ],
+    "Pulse nuts, garlic and basil. Fold in parmesan and oil."
+  ],
+  [
+    "Pistachio pesto",
+    145,
+    [
+      [
+        "Pistachios",
+        65
+      ],
+      [
+        "Basil",
+        15
+      ],
+      [
+        "Olive oil",
+        45
+      ],
+      [
+        "Lemon",
+        6
+      ],
+      [
+        "Parmesan",
+        14
+      ]
+    ],
+    "Toast nuts lightly, cool and pulse. Stir in the remaining ingredients."
+  ],
+  [
+    "Vodka sauce",
+    340,
+    [
+      [
+        "Tomato sauce",
+        280
+      ],
+      [
+        "Cream",
+        65
+      ],
+      [
+        "Vodka",
+        25
+      ],
+      [
+        "Onion",
+        30
+      ],
+      [
+        "Olive oil",
+        10
+      ],
+      [
+        "Chilli",
+        1
+      ]
+    ],
+    "Soften onion in oil. Remove from heat to add vodka. Simmer with tomatoes until thick, then stir in cream."
+  ],
+  [
+    "Garlic butter",
+    110,
+    [
+      [
+        "Butter",
+        95
+      ],
+      [
+        "Garlic",
+        12
+      ],
+      [
+        "Parsley",
+        3
+      ]
+    ],
+    "Mash garlic into softened butter. Fold in chopped parsley."
+  ],
+  [
+    "Basil oil",
+    90,
+    [
+      [
+        "Basil",
+        20
+      ],
+      [
+        "Olive oil",
+        80
+      ]
+    ],
+    "Blend until bright, strain and use immediately."
+  ],
+  [
+    "Whipped ricotta",
+    230,
+    [
+      [
+        "Ricotta",
+        210
+      ],
+      [
+        "Olive oil",
+        12
+      ],
+      [
+        "Lemon",
+        8
+      ]
+    ],
+    "Whip the ricotta and oil until light. Season with lemon."
+  ],
+  [
+    "Pumpkin cream",
+    255,
+    [
+      [
+        "Pumpkin",
+        300
+      ],
+      [
+        "Cream",
+        45
+      ],
+      [
+        "Garlic",
+        6
+      ],
+      [
+        "Salt",
+        2
+      ]
+    ],
+    "Roast pumpkin and garlic until soft. Blend with cream and season."
+  ],
+  [
+    "Chilli butter",
+    110,
+    [
+      [
+        "Butter",
+        100
+      ],
+      [
+        "Chilli",
+        4
+      ],
+      [
+        "Garlic",
+        6
+      ]
+    ],
+    "Mix finely chopped chilli and garlic into soft butter."
+  ]
+]

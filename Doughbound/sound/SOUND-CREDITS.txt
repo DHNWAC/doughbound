@@ -1,0 +1,63 @@
+Doughbound sound credits
+
+The eight tunes were composed for Doughbound. No existing melody was used as a source.
+
+Everything recorded by others was released by its maker under Creative Commons Zero (CC0 1.0),
+which allows any use, including commercial, and asks for no credit. They are listed out of thanks.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Instruments
+  Double bass: Meatbass, Karoryfer Samples. https://github.com/sfzinstruments/karoryfer.meatbass
+  Drums and brushes: Swirly Drums, Karoryfer Samples. https://github.com/sfzinstruments/karoryfer.swirly-drums
+  Classical guitar: Spanish Classical Guitar, FreePats. https://github.com/freepats/spanish-classical-guitar
+  Grand piano and vibraphone: Versilian Community Sample Library. https://github.com/sgossner/VCSL
+
+Kitchen and room recordings, from freesound.org (found through the FSD50K collection)
+  50061  rain_session_27sec_2007.wav, by vibe_crc
+  119500  Gentle Rain on Concrete.wav, by ingudios
+  149268  ding 3.wav, by organicmanpl
+  159645  CHAIR,_WOODEN_SQUEAKS2.wav, by rightpurdy
+  164471  Crackle (fire).wav, by Adam_N
+  166717  Moped driving by, by Bradovic
+  211246  PageRustle, by Tomoyo Ichijouji
+  217501  Shuffling cards 02.WAV, by VKProduktion
+  221515  service bell ring, by AlaskaRobotics
+  221650  Footstep Drag Indoors .wav, by abbahoot
+  249931  pressing a light toggle switch, by hintringer
+  255650  Wine Glass Hit G#5, by spectral9
+  255651  Wine Glass Hit A5, by spectral9
+  255654  Wine Glass Hit C6, by spectral9
+  264312  Fire Place.aif, by olliehahn12
+  319154  Index Card Flips (handle business paper mvmt) 02.wav, by cmorris035
+  332112  newspaper_open_point.wav, by rambler52
+  335512  writing-long-sketch-06, by newagesoup
+  337086  writing - pen 01.wav, by Anthousai
+  341068  bottle clink, by Sevin7
+  342637  cooking-gas-burner.wav, by cynthia_1968
+  345053  epson receipt printer6, by azumarill
+  346696  Chink_04.wav, by Adam_N
+  346699  Chink_01.wav, by Adam_N
+  348024  Rain on Canvas 01.wav, by mikala_oidua
+  360788  hakken_champignons.wav, by dutchlady
+  367754  Gas Stove Fire Light.MP3, by FunWithSound
+  369398  Rain on open window, by rippinclaws
+  370938  fire-crackling.wav, by jmehlferber
+  377500  hrnek položení.wav, by 13GPanska_Nalevajko_Filip
+  386162  Gas furnace - Relaxed ignition, by ldezem
+  397449  tear3.bi.wav, by yotamorimoto
+  398738  rain - garage - left door.wav, by Anthousai
+  398741  rain - outside window.wav, by Anthousai
+  405753  sizzle4-water-into-hot-pan.wav, by davidh4976
+  405754  sizzle3-water-into-hot-pan.wav, by davidh4976
+  405755  sizzle2-water-into-hot-pan.wav, by davidh4976
+  406273  hit - wooden 01.wav, by Anthousai
+  406274  hit - wooden 08.wav, by Anthousai
+  406275  hit - wooden 07.wav, by Anthousai
+  406277  hit - wooden 05.wav, by Anthousai
+  406278  hit - wooden 09.wav, by Anthousai
+  406428  Cutlery-003.wav, by kretopi
+  407143  Putting coins in wallet.wav, by contadordehistoriascast
+  410404  Fire.000924_0418.wav, by AlexanderChe
+  411532  Gas stove.wav, by happy_boozer
+  418523  put_down_a_plate.wav, by 14FPanskaKremenakova_Marie
+  434143  Cork pop.wav, by mfearnley

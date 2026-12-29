@@ -1,0 +1,14 @@
+[
+ {"id":"margherita","name":"Margherita","ingredients":["tomato","fior di latte","basil","olive oil"]},
+ {"id":"marinara","name":"Marinara","ingredients":["tomato","sliced garlic","oregano","olive oil"]},
+ {"id":"potato","name":"Potato","ingredients":["roast potato","fior di latte","gorgonzola","garlic","rosemary"]},
+ {"id":"prawn","name":"Prawn","ingredients":["vodka sauce","prawns","chilli","lemon","parsley","fior di latte"]},
+ {"id":"rosa","name":"Rosa","ingredients":["red onion","parmesan","rosemary","pistachios","white base"]},
+ {"id":"clam","name":"Clam","ingredients":["clams","pecorino","fermented chilli","garlic","parsley","lemon"]},
+ {"id":"mortadella","name":"Mortadella","ingredients":["mortadella","stracciatella","pistachio","basil","white base"]},
+ {"id":"pepperoni","name":"Pepperoni","ingredients":["tomato","mozzarella","cupped pepperoni","hot honey"]},
+ {"id":"eggplant","name":"Eggplant","ingredients":["tomato","roast eggplant","capsicum","fior di latte","basil"]},
+ {"id":"funghi","name":"Funghi","ingredients":["mixed mushrooms","ricotta","garlic","mozzarella","white base"]},
+ {"id":"pumpkin","name":"Pumpkin","ingredients":["roast pumpkin","fior di latte","confit garlic","fried kale","basil"]},
+ {"id":"diavola","name":"Diavola","ingredients":["tomato","spicy salami","mozzarella","fresh chilli"]}
+]

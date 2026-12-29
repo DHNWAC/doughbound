@@ -1,0 +1,10 @@
+node_modules
+test-output
+builds
+screenshots
+__pycache__
+.vercel
+# restaurant logos stay in private copies only
+Doughbound/js/logos.js
+# personal saved data
+Doughbound backup*.json

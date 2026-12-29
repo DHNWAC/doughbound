@@ -1,0 +1,47 @@
+DOUGHBOUND
+
+OPEN IT
+Double-click "Doughbound.cmd". It opens in its own window.
+Want a tomato on your desktop? Double-click "Put Doughbound on my desktop.cmd" once.
+Keep everything in this folder together. You can move the whole folder anywhere.
+It works without the internet. Only the links to restaurant menus need it.
+
+YOUR FIRST PIZZA NIGHT
+1. Click the table in the kitchen, or "Pizza Nights" at the top, then "Plan a pizza night".
+2. Say how many people and pizzas, and how many must be vegetarian, pork-free or seafood.
+   The numbers move each other so they can never clash.
+3. Pick each pizza yourself. You cannot add more than the number you set.
+   "Deal me" fills only the spots you have not picked. "Optimise" suggests cheaper swaps.
+   Right click a pizza or a night to remove it. Every removal can be undone.
+4. "Shop" writes the list, with the total at the bottom. Press "Have it" for anything already at home.
+5. "Dough" tells you what to weigh and when. "Add to calendar" gives you reminders.
+6. "Remember" keeps scores, photos and notes. Close the night when you are done.
+
+THE KITCHEN
+Gino cooks and sells pizzas on the home screen, starting with the ones picked for your next night.
+Click a neighbour at the window, or a pizza, to see what it is. Click Gino or the cat to say hello.
+
+CAN'T DECIDE?
+"Deal Me" (or the oven in the kitchen) picks one for you, within any filters you set.
+
+SOUND
+Music plays each time you open the app, in a random order. "Sound on" at the top right mutes the music
+and the kitchen sounds together, and they stay muted until you turn them back on. Volume is in Settings.
+
+SHOWING FRIENDS
+Settings > Hide prices and dollar figures takes every dollar amount out of the app until you untick it.
+
+YOUR DATA
+Everything is saved on this computer, in Microsoft Edge, as you go.
+Settings > Save a backup makes a file you can keep somewhere safe. Do it now and then, and always
+before you reset Edge, clear its browsing data or change computers.
+Settings > Earlier copies has the last seven days, without photos.
+If you used the first Doughbound on this computer, your favourites and nights appear by themselves.
+
+GOOD TO KNOW
+- Vegetarian, pork-free and allergy labels come from the ingredient list. Read the real packets.
+  Pork-free does not mean halal. "Never" in Settings is about taste, not allergies.
+- Restaurant pizzas are home versions. Toppings follow the menus we could read on 28 December 2026.
+  The weights and methods are ours.
+- Most prices are estimates until you type in your own. Click a price in a shopping list, or "Prices" in the kitchen.
+- Press / anywhere to search for a pizza.

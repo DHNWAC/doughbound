@@ -1,0 +1,924 @@
+[
+  {
+    "shop": "Bella Brutta",
+    "city": "Newtown",
+    "url": "https://order.bellabrutta.com.au/",
+    "recipeIds": [
+      "marinara",
+      "margherita",
+      "bella-brutta-bella-supreme",
+      "bella-brutta-cavolo-nero",
+      "clam",
+      "bella-brutta-mortadella",
+      "potato",
+      "bella-brutta-pepperoni",
+      "bella-brutta-peach-and-prosciutto-pizza",
+      "bella-brutta-sausage"
+    ]
+  },
+  {
+    "shop": "Pizzeria Bianco",
+    "city": "Los Angeles",
+    "url": "https://www.pizzeriabianco.com/s/PizzeriaLA_DINNERMENU2025asd.pdf",
+    "recipeIds": [
+      "pizzeria-bianco-margherita",
+      "pizzeria-bianco-sonny-boy",
+      "rosa",
+      "pizzeria-bianco-biancoverde",
+      "pizzeria-bianco-wiseguy"
+    ]
+  },
+  {
+    "shop": "Department of Pizza",
+    "city": "Canberra",
+    "url": "https://departmentofpizza.com.au/wp-content/uploads/2023/12/Antipasti-Dessert.pdf",
+    "recipeIds": [
+      "department-of-pizza-potato-prosciutto",
+      "department-of-pizza-salami-mushroom-olive",
+      "department-of-pizza-four-cheese",
+      "department-of-pizza-prosciutto-roquette",
+      "department-of-pizza-salami-cherry-tomato",
+      "department-of-pizza-vege",
+      "department-of-pizza-pesto-cherry-tomato",
+      "department-of-pizza-ham-mushroom",
+      "department-of-pizza-garlic-prawn",
+      "department-of-pizza-salami",
+      "department-of-pizza-pancetta-zucchini"
+    ]
+  },
+  {
+    "shop": "Mama Dough",
+    "city": "Canberra",
+    "url": "https://mamadough.com.au/menu",
+    "recipeIds": [
+      "mama-dough-prosciutto-roquette",
+      "mama-dough-ham-pineapple",
+      "mama-dough-salami",
+      "mama-dough-caramelised-onion",
+      "mama-dough-sausage-potato",
+      "pumpkin",
+      "funghi",
+      "mama-dough-capricciosa",
+      "prawn"
+    ]
+  },
+  {
+    "shop": "Yard Sale Pizza",
+    "city": "London",
+    "url": "https://yardsalepizza.com/menu/",
+    "recipeIds": [
+      "yard-sale-pizza-margherita",
+      "yard-sale-pizza-feliz-ragudad",
+      "yard-sale-pizza-tsb",
+      "yard-sale-pizza-ny-marg",
+      "yard-sale-pizza-holy-pepperoni",
+      "yard-sale-pizza-the-aubergine-2-0",
+      "yard-sale-pizza-new-porker",
+      "yard-sale-pizza-the-full-house",
+      "yard-sale-pizza-sloppy-g",
+      "yard-sale-pizza-unholy-pepperoni",
+      "yard-sale-pizza-guindillas-in-the-mist",
+      "yard-sale-pizza-mr-lava-lava"
+    ]
+  },
+  {
+    "shop": "Pizza Lucé",
+    "city": "St Paul",
+    "url": "https://pizzaluce.com/menu/st-paul",
+    "recipeIds": [
+      "pizza-luc-bulgogi-pizza",
+      "pizza-luc-bulgogi-pizza-vegetarian",
+      "pizza-luc-the-luc",
+      "pizza-luc-the-margherita",
+      "pizza-luc-the-wrangler",
+      "pizza-luc-the-classic",
+      "pizza-luc-ruby-rae",
+      "pizza-luc-the-bear",
+      "pizza-luc-hulape-o",
+      "pizza-luc-spanish-chicken",
+      "pizza-luc-the-maximus",
+      "pizza-luc-ranchero-pizza"
+    ]
+  },
+  {
+    "shop": "&pizza",
+    "city": "USA",
+    "url": "https://andpizza.com/menu-listing/",
+    "recipeIds": [
+      "pizza-lil-roni",
+      "pizza-american-honey",
+      "pizza-maverick",
+      "pizza-new-g",
+      "pizza-me-don-t-sub-me",
+      "pizza-pineapple-jak-d",
+      "pizza-thee-outlaw",
+      "pizza-cbr",
+      "pizza-dirty-bird",
+      "pizza-elote-loco",
+      "pizza-moonstruck",
+      "pizza-the-farmers-daughter"
+    ]
+  },
+  {
+    "shop": "Pizzeria Lola",
+    "city": "Minneapolis",
+    "url": "https://www.pizzerialola.com/menu/",
+    "recipeIds": [
+      "pizzeria-lola-mushroom-birria-pie",
+      "pizzeria-lola-korean-bbq",
+      "pizzeria-lola-my-sha-roni",
+      "pizzeria-lola-lady-zaza",
+      "pizzeria-lola-old-reliable",
+      "pizzeria-lola-la-creme",
+      "pizzeria-lola-xerxes",
+      "pizzeria-lola-hawaii-pie-o",
+      "pizzeria-lola-sweet-italian",
+      "pizzeria-lola-tavern-pie",
+      "pizzeria-lola-forager",
+      "pizzeria-lola-la-parisienne",
+      "pizzeria-lola-marinara",
+      "pizzeria-lola-boise",
+      "pizzeria-lola-perfect-pickle-pie"
+    ]
+  },
+  {
+    "shop": "Emmy Squared",
+    "city": "New York",
+    "url": "https://www.emmysquaredpizza.com/west-village-menus/",
+    "recipeIds": [
+      "emmy-squared-mvp",
+      "emmy-squared-roni-supreme",
+      "emmy-squared-meatmaxx",
+      "emmy-squared-arenstein",
+      "emmy-squared-good-paulie",
+      "emmy-squared-emily",
+      "emmy-squared-for-the-nguyen"
+    ]
+  },
+  {
+    "shop": "Peddling Pizza",
+    "city": "St Albans",
+    "url": "https://www.gozney.com/blogs/recipes/nduja-and-pepperoni-pizza-recipe",
+    "recipeIds": [
+      "peddling-pizza-the-peddler"
+    ]
+  },
+  {
+    "shop": "Pizzaiolo",
+    "city": "Toronto",
+    "url": "https://pizzaiolo.ca/orders/gourmet-meat-pizzas/categories",
+    "recipeIds": [
+      "pizzaiolo-honeylulu-heat",
+      "pizzaiolo-joey-zaza",
+      "pizzaiolo-toni-loves-margherita",
+      "pizzaiolo-pesci",
+      "pizzaiolo-franki-valli",
+      "pizzaiolo-honey-heat",
+      "pizzaiolo-honey-jalapeno",
+      "pizzaiolo-nacho",
+      "pizzaiolo-salumi",
+      "pizzaiolo-americana",
+      "pizzaiolo-brando",
+      "pizzaiolo-canadiana",
+      "pizzaiolo-capone",
+      "pizzaiolo-gianni-ola",
+      "pizzaiolo-honolulu",
+      "pizzaiolo-mafioso",
+      "pizzaiolo-meat-lover",
+      "pizzaiolo-sicilian",
+      "pizzaiolo-soprano",
+      "pizzaiolo-thai-pie",
+      "pizzaiolo-the-godfather",
+      "pizzaiolo-whole-wheat-meat",
+      "pizzaiolo-beefaroni"
+    ]
+  },
+  {
+    "shop": "The Pizza Library",
+    "city": "New Zealand",
+    "url": "https://thepizzalibrary.co.nz/pizza-library-menu-traditional-pizza/",
+    "recipeIds": [
+      "the-pizza-library-3-blind-mice",
+      "the-pizza-library-hamlet",
+      "the-pizza-library-narnia",
+      "the-pizza-library-the-cat-in-the-hat",
+      "the-pizza-library-the-italian-job",
+      "the-pizza-library-oliver-twist",
+      "the-pizza-library-james-the-giant-peach",
+      "the-pizza-library-little-women",
+      "the-pizza-library-the-bible",
+      "the-pizza-library-babe",
+      "the-pizza-library-treasure-island",
+      "the-pizza-library-the-bolognese",
+      "the-pizza-library-pride-pesto",
+      "the-pizza-library-slumdog-millionaire",
+      "the-pizza-library-catch-22",
+      "the-pizza-library-blinky-bill",
+      "the-pizza-library-the-last-emperor",
+      "the-pizza-library-the-godfather",
+      "the-pizza-library-peter-rabbit",
+      "the-pizza-library-couch-potato",
+      "the-pizza-library-popeye"
+    ]
+  },
+  {
+    "shop": "The Pizza Press",
+    "city": "USA",
+    "url": "https://thepizzapress.com/signature-menu/",
+    "recipeIds": [
+      "the-pizza-press-the-tribune",
+      "the-pizza-press-the-times",
+      "the-pizza-press-the-chronicle",
+      "the-pizza-press-the-herald",
+      "the-pizza-press-the-sun"
+    ]
+  },
+  {
+    "shop": "Flatbread Company",
+    "city": "Portland, ME",
+    "url": "https://flatbreadcompany.com/locations/portland-me/",
+    "recipeIds": [
+      "flatbread-company-carne",
+      "flatbread-company-veggie",
+      "flatbread-company-pemberton-potato-pie",
+      "flatbread-company-harvest",
+      "flatbread-company-jay-s-heart",
+      "flatbread-company-pepperoni-mushroom",
+      "flatbread-company-casco-bay-community-flatbread",
+      "flatbread-company-cheese-herb-18-50-14-50",
+      "flatbread-company-our-maple-fennel-sausage",
+      "flatbread-company-mopsy-s-kalua-pie",
+      "flatbread-company-coevolution",
+      "flatbread-company-chicken-bacon-ranch"
+    ]
+  },
+  {
+    "shop": "Blind Onion",
+    "city": "USA",
+    "url": "https://www.blindonion.com/house.html",
+    "recipeIds": [
+      "blind-onion-margherita",
+      "blind-onion-pesto-broccoli",
+      "blind-onion-chicken-alfredo",
+      "blind-onion-bbq-chicken",
+      "blind-onion-chicken-parmesan",
+      "blind-onion-blind-hawaiian",
+      "blind-onion-the-sammy-special",
+      "blind-onion-popeye",
+      "blind-onion-greek",
+      "blind-onion-breath-buster",
+      "blind-onion-garden-of-eatin",
+      "blind-onion-vegetarian",
+      "blind-onion-von-freight-train",
+      "blind-onion-general-s",
+      "blind-onion-carnivore"
+    ]
+  },
+  {
+    "shop": "Transfer Pizzeria",
+    "city": "Milwaukee",
+    "url": "https://transfermke.com/menu",
+    "recipeIds": [
+      "transfer-pizzeria-italian-sausage",
+      "transfer-pizzeria-hot-rod",
+      "transfer-pizzeria-katalina",
+      "transfer-pizzeria-s-m-o",
+      "transfer-pizzeria-prosciutto-funghi",
+      "transfer-pizzeria-garlic-special",
+      "transfer-pizzeria-garlic-lovers",
+      "transfer-pizzeria-billy-bob",
+      "transfer-pizzeria-allium",
+      "transfer-pizzeria-the-dill",
+      "transfer-pizzeria-tutti-vegetariani",
+      "transfer-pizzeria-la-bella",
+      "transfer-pizzeria-diavola",
+      "transfer-pizzeria-paisano",
+      "transfer-pizzeria-da-vinci",
+      "transfer-pizzeria-roasted-potato-chicken",
+      "transfer-pizzeria-stacy-s-special",
+      "transfer-pizzeria-melanzana",
+      "transfer-pizzeria-deluxe"
+    ]
+  },
+  {
+    "shop": "Ian’s Pizza",
+    "city": "Madison",
+    "url": "https://ianspizza.com/menu/madison/",
+    "recipeIds": [
+      "ian-s-pizza-mac-n-cheese",
+      "ian-s-pizza-spinach-feta-pesto",
+      "ian-s-pizza-tomato-pesto",
+      "ian-s-pizza-drunken-ravioli",
+      "ian-s-pizza-all-the-veg",
+      "ian-s-pizza-smokey-the-bandit",
+      "ian-s-pizza-maui-wowie",
+      "ian-s-pizza-buffalo-chicken",
+      "ian-s-pizza-penne-alfredo",
+      "ian-s-pizza-baked-penne",
+      "ian-s-pizza-pomodoro",
+      "ian-s-pizza-macho-nacho",
+      "ian-s-pizza-cheesy-potato-ranch",
+      "ian-s-pizza-classic-sausage",
+      "ian-s-pizza-pepperoni-sausage",
+      "ian-s-pizza-pepperoni-mushroom"
+    ]
+  },
+  {
+    "shop": "The Flying Goat",
+    "city": "Spokane",
+    "url": "https://www.theflyinggoat.com/menu/",
+    "recipeIds": [
+      "the-flying-goat-gordon",
+      "the-flying-goat-waikiki",
+      "the-flying-goat-kiernan",
+      "the-flying-goat-alberta",
+      "the-flying-goat-heroy",
+      "the-flying-goat-lacrosse",
+      "the-flying-goat-fairview",
+      "the-flying-goat-cora",
+      "the-flying-goat-dalton",
+      "the-flying-goat-driscoll",
+      "the-flying-goat-d-street"
+    ]
+  },
+  {
+    "shop": "Pizza Rock",
+    "city": "Las Vegas",
+    "url": "https://pizzarocklasvegas.com/menu/prlv/",
+    "recipeIds": [
+      "pizza-rock-marinara",
+      "pizza-rock-papa-gino",
+      "pizza-rock-tony-2-times",
+      "pizza-rock-buffalo-chicken",
+      "pizza-rock-caliente",
+      "pizza-rock-river-city-ranch-thin-crust",
+      "pizza-rock-vodka-pie-sesame-seed-thin-crust",
+      "pizza-rock-the-butcher-all-meat",
+      "pizza-rock-old-smokey",
+      "pizza-rock-the-true-hawaiian",
+      "pizza-rock-mortadella-e-burrata-sesame-seed-thin-crust",
+      "pizza-rock-diavola",
+      "pizza-rock-the-verdura-veggie",
+      "pizza-rock-artichoke-joe",
+      "pizza-rock-grandma-the-butcher",
+      "pizza-rock-spicy-grandma",
+      "pizza-rock-traditional",
+      "pizza-rock-the-shop",
+      "pizza-rock-burrata-king",
+      "pizza-rock-meathead",
+      "pizza-rock-motor-city",
+      "pizza-rock-deville",
+      "pizza-rock-the-motown",
+      "pizza-rock-maple-mushroom",
+      "pizza-rock-sweet-hot-honey",
+      "pizza-rock-honey-girl",
+      "pizza-rock-eddie-muenster",
+      "pizza-rock-quattro-carne",
+      "pizza-rock-smoke-show",
+      "pizza-rock-double-down",
+      "pizza-rock-shrooming",
+      "pizza-rock-sam-giancana",
+      "pizza-rock-the-little-italian",
+      "pizza-rock-chicagoland",
+      "pizza-rock-old-chicago",
+      "pizza-rock-chicago-s-finest",
+      "pizza-rock-hell-with-it",
+      "pizza-rock-smokey-the-pig",
+      "pizza-rock-tomato-lover",
+      "pizza-rock-don-giovanni",
+      "pizza-rock-tony-s-upside-down"
+    ]
+  },
+  {
+    "shop": "Luigi’s Pizza Bar",
+    "city": "Sydney",
+    "url": "https://luigispizzabar.com.au/our-menu/",
+    "recipeIds": [
+      "luigi-s-pizza-bar-meat-lovers",
+      "luigi-s-pizza-bar-ham-and-cheese",
+      "luigi-s-pizza-bar-vegetarian",
+      "luigi-s-pizza-bar-napolitano",
+      "luigi-s-pizza-bar-mexicana",
+      "luigi-s-pizza-bar-capricciosa",
+      "luigi-s-pizza-bar-supreme",
+      "luigi-s-pizza-bar-caprice",
+      "luigi-s-pizza-bar-luigi-s-special",
+      "luigi-s-pizza-bar-four-seasons",
+      "luigi-s-pizza-bar-aussie",
+      "luigi-s-pizza-bar-italian",
+      "luigi-s-pizza-bar-viva",
+      "luigi-s-pizza-bar-caesar-chicken",
+      "luigi-s-pizza-bar-evora",
+      "luigi-s-pizza-bar-muro",
+      "luigi-s-pizza-bar-greek",
+      "luigi-s-pizza-bar-tandoori-chicken",
+      "luigi-s-pizza-bar-bbq-chicken",
+      "luigi-s-pizza-bar-bari",
+      "luigi-s-pizza-bar-roast-pumpkin",
+      "luigi-s-pizza-bar-jakarta",
+      "luigi-s-pizza-bar-amalfi",
+      "luigi-s-pizza-bar-chilli-prawns",
+      "luigi-s-pizza-bar-garlic-prawns",
+      "luigi-s-pizza-bar-marinara",
+      "luigi-s-pizza-bar-iceland"
+    ]
+  },
+  {
+    "shop": "Extreme Pizza",
+    "city": "USA",
+    "url": "https://www.extremepizza.com/menus/",
+    "recipeIds": [
+      "extreme-pizza-the-spice-route",
+      "extreme-pizza-yard-sale",
+      "extreme-pizza-the-mammoth",
+      "extreme-pizza-aveiro",
+      "extreme-pizza-the-boar-der",
+      "extreme-pizza-the-shredder",
+      "extreme-pizza-everest",
+      "extreme-pizza-mont-blanc",
+      "extreme-pizza-paia-pie",
+      "extreme-pizza-railroad-grade",
+      "extreme-pizza-ragin-rooster",
+      "extreme-pizza-kickin-chicken",
+      "extreme-pizza-wingin-it",
+      "extreme-pizza-poultrygeist",
+      "extreme-pizza-baja-1000",
+      "extreme-pizza-ghost-wave",
+      "extreme-pizza-up-the-creek",
+      "extreme-pizza-the-bunny-slope",
+      "extreme-pizza-the-screamin-tomato",
+      "extreme-pizza-peace-in-the-middle-east",
+      "extreme-pizza-mr-pestato-head",
+      "extreme-pizza-green-with-envy",
+      "extreme-pizza-drag-it-thru-the-garden",
+      "extreme-pizza-holy-cow",
+      "extreme-pizza-pandora-s-box",
+      "extreme-pizza-white-out"
+    ]
+  },
+  {
+    "shop": "Paradise Park",
+    "city": "Chicago",
+    "url": "https://www.happycamper.pizza/paradise-park/",
+    "recipeIds": [
+      "paradise-park-cheese",
+      "paradise-park-nadene",
+      "paradise-park-bbq-chicken",
+      "paradise-park-the-sammilton",
+      "paradise-park-birria-za",
+      "paradise-park-special-k",
+      "paradise-park-hawaiian",
+      "paradise-park-big-teve",
+      "paradise-park-street-corn",
+      "paradise-park-ava-lance",
+      "paradise-park-chicken-ranch",
+      "paradise-park-mercenary",
+      "paradise-park-buffalo-chicken",
+      "paradise-park-gettin-figgy-with-it"
+    ]
+  },
+  {
+    "shop": "Pitfire Pizza",
+    "city": "California",
+    "url": "https://www.pitfirepizza.com/menu/main-menu/",
+    "recipeIds": [
+      "pitfire-pizza-margherita",
+      "pitfire-pizza-field-mushroom",
+      "pitfire-pizza-say-cheese",
+      "pitfire-pizza-honey-bear",
+      "pitfire-pizza-pineapple-express",
+      "pitfire-pizza-epic-bbq-chicken",
+      "pitfire-pizza-brussels-sprouts-bacon",
+      "pitfire-pizza-sausage-party",
+      "pitfire-pizza-burrata"
+    ]
+  },
+  {
+    "shop": "Hotlips",
+    "city": "Portland, OR",
+    "url": "https://www.hotlipspizza.com/menu",
+    "recipeIds": [
+      "hotlips-pepperpineape-o",
+      "hotlips-bbq-chicken",
+      "hotlips-italian-combo",
+      "hotlips-carnivore-bliss",
+      "hotlips-natalia",
+      "hotlips-spud-bacon",
+      "hotlips-waldorf",
+      "hotlips-umami-mia",
+      "hotlips-ricotta-rita",
+      "hotlips-florence",
+      "hotlips-athena",
+      "hotlips-mushroom-basil-pesto"
+    ]
+  },
+  {
+    "shop": "Pizza Port",
+    "city": "California",
+    "url": "https://www.pizzaport.com/food/pizza/",
+    "recipeIds": [
+      "pizza-port-bacon-cheeseburger",
+      "pizza-port-bbq-chicken",
+      "pizza-port-garlic-veggie",
+      "pizza-port-margherita",
+      "pizza-port-meet-extreme-meat",
+      "pizza-port-bressi-ranch",
+      "pizza-port-carlsbad",
+      "pizza-port-imperial-beach",
+      "pizza-port-laguna",
+      "pizza-port-lahaina",
+      "pizza-port-monterey",
+      "pizza-port-ocean-beach",
+      "pizza-port-roma",
+      "pizza-port-san-clemente",
+      "pizza-port-san-francisco",
+      "pizza-port-san-marcos",
+      "pizza-port-solana",
+      "pizza-port-vallarta"
+    ]
+  },
+  {
+    "shop": "Franco Manca",
+    "city": "UK",
+    "url": "https://www.francomanca.co.uk/menu/",
+    "recipeIds": [
+      "franco-manca-marinara",
+      "franco-manca-prosciutto-funghi",
+      "franco-manca-napoli",
+      "franco-manca-chorizo",
+      "franco-manca-spicy-salami",
+      "franco-manca-mezzaluna",
+      "franco-manca-tre-porcellini",
+      "franco-manca-truffle-burrata",
+      "franco-manca-potato-and-gorgonzola",
+      "franco-manca-rag-genovese"
+    ]
+  },
+  {
+    "shop": "The Pizza Co.",
+    "city": "Camberwell",
+    "url": "https://orderonline.thepizzaco.com.au/?page=browse",
+    "recipeIds": [
+      "the-pizza-co-bbq-chicken",
+      "the-pizza-co-garlic-prawns",
+      "the-pizza-co-hot-diablo",
+      "the-pizza-co-margherita",
+      "the-pizza-co-marinara",
+      "the-pizza-co-meat-lovers",
+      "the-pizza-co-mediterranean",
+      "the-pizza-co-mexicana",
+      "the-pizza-co-new-yorker",
+      "the-pizza-co-pepperoni",
+      "the-pizza-co-pesto-chicken",
+      "the-pizza-co-pollo-and-pineapple",
+      "the-pizza-co-satay-chicken",
+      "the-pizza-co-tandoori-chicken",
+      "the-pizza-co-the-boss",
+      "the-pizza-co-vegetarian",
+      "the-pizza-co-aussie"
+    ]
+  },
+  {
+    "shop": "Made in Italy",
+    "city": "Sydney",
+    "url": "https://madeinitaly.com.au/menu/",
+    "recipeIds": [
+      "made-in-italy-americana",
+      "made-in-italy-calabrese",
+      "made-in-italy-capricciosa",
+      "made-in-italy-contadina",
+      "made-in-italy-funghi",
+      "made-in-italy-gamberi",
+      "made-in-italy-made-in-italy",
+      "made-in-italy-margherita",
+      "made-in-italy-meat-lovers",
+      "made-in-italy-pollo",
+      "made-in-italy-suprema",
+      "made-in-italy-vegetariana"
+    ]
+  },
+  {
+    "shop": "Pizzaiolo",
+    "city": "Toronto",
+    "url": "https://pizzaiolo.ca/orders?set_catering_order=1",
+    "recipeIds": [
+      "pizzaiolo-fredo",
+      "pizzaiolo-giardiniera",
+      "pizzaiolo-mediterranean",
+      "pizzaiolo-pollo-picante",
+      "pizzaiolo-primavera",
+      "pizzaiolo-rapini",
+      "pizzaiolo-spinotta",
+      "pizzaiolo-sweetie-pie",
+      "pizzaiolo-the-sonny-like-it-hot",
+      "pizzaiolo-veggie-lover",
+      "pizzaiolo-vittoria",
+      "pizzaiolo-whole-wheat-diana",
+      "pizzaiolo-whole-wheat-veggie"
+    ]
+  },
+  {
+    "shop": "The Pizza Place",
+    "city": "Calliope",
+    "url": "https://thepizzaplace.com.au/",
+    "recipeIds": [
+      "the-pizza-place-margherita",
+      "the-pizza-place-meatlovers",
+      "the-pizza-place-supreme",
+      "the-pizza-place-vegie",
+      "the-pizza-place-bacon-cheese-burger",
+      "the-pizza-place-capricciosa",
+      "the-pizza-place-spicy-fiesta",
+      "the-pizza-place-bbq-chicken-bacon",
+      "the-pizza-place-tropical-chicken",
+      "the-pizza-place-satay-chicken",
+      "the-pizza-place-creamy-chicken-carbonara",
+      "the-pizza-place-peri-peri-chicken",
+      "the-pizza-place-chicken-supreme",
+      "the-pizza-place-eggs-benedict",
+      "the-pizza-place-mega-meatlovers",
+      "the-pizza-place-steakhouse",
+      "the-pizza-place-garlic-prawn",
+      "the-pizza-place-surf-and-turf"
+    ]
+  },
+  {
+    "shop": "Crust",
+    "city": "Australia",
+    "url": "https://www.crust.com.au/menu/pizza",
+    "recipeIds": [
+      "crust-vegetarian-supreme",
+      "crust-bbq-chicken",
+      "crust-vietnamese-chilli-chicken",
+      "crust-1889-margherita",
+      "crust-peri-peri-chicken",
+      "crust-pesto-chicken"
+    ]
+  },
+  {
+    "shop": "The Oven",
+    "city": "Australia",
+    "url": "https://www.thepizzaoven.com.au/menus",
+    "recipeIds": [
+      "the-oven-garlic-herb-and-cheese",
+      "the-oven-vegetarian",
+      "the-oven-gourmet-veg",
+      "the-oven-pepperoni-plus",
+      "the-oven-bbq-meatlovers",
+      "the-oven-bbq-chicken-bacon",
+      "the-oven-satay-chicken",
+      "the-oven-supreme",
+      "the-oven-potato-proscuitto"
+    ]
+  },
+  {
+    "shop": "Rosati’s",
+    "city": "USA",
+    "url": "https://www.rosatispizza.com/menu",
+    "recipeIds": [
+      "rosati-s-rosati-s-monster",
+      "rosati-s-the-heavyweight",
+      "rosati-s-meat-classic",
+      "rosati-s-pepperoni-supreme",
+      "rosati-s-sausage-supreme",
+      "rosati-s-s-o-b-bbq-special",
+      "rosati-s-vegetarian-deluxe",
+      "rosati-s-spinach-classic",
+      "rosati-s-hawaiian-luau",
+      "rosati-s-white-pizza"
+    ]
+  },
+  {
+    "shop": "Mountain Mike’s",
+    "city": "USA",
+    "url": "https://www.mountainmikespizza.com/menu/",
+    "recipeIds": [
+      "mountain-mike-s-crispy-curly-hot-n-swicy",
+      "mountain-mike-s-the-everest",
+      "mountain-mike-s-pikes-peak",
+      "mountain-mike-s-mt-veggiemore",
+      "mountain-mike-s-chicken-club",
+      "mountain-mike-s-snowy-alps",
+      "mountain-mike-s-the-mckinley",
+      "mountain-mike-s-pineapple-chicken-luau",
+      "mountain-mike-s-bbq-at-the-ranch",
+      "mountain-mike-s-spicy-himalayan-pizza",
+      "mountain-mike-s-vegetarian-spicy-himalayan-pizza",
+      "mountain-mike-s-robbers-roost",
+      "mountain-mike-s-sizzlin-bacon-classic",
+      "mountain-mike-s-garlic-tuscan"
+    ]
+  },
+  {
+    "shop": "Boston Pizza",
+    "city": "Canada",
+    "url": "https://bostonpizza.com/en/menu/pizza.html",
+    "recipeIds": [
+      "boston-pizza-buffalo-chicken-pizza",
+      "boston-pizza-loaded-pepperoni-bacon-pizza",
+      "boston-pizza-pineapple-express-pizza",
+      "boston-pizza-pepperoni-stinger-pizza",
+      "boston-pizza-spicy-perogy",
+      "boston-pizza-italian-deli-pizza",
+      "boston-pizza-the-meateor",
+      "boston-pizza-carbonara-pizza",
+      "boston-pizza-deluxe",
+      "boston-pizza-mediterranean",
+      "boston-pizza-royal-hawaiian",
+      "boston-pizza-whisky-bbq-chicken",
+      "boston-pizza-smash-burger-pizza",
+      "boston-pizza-vegetarian",
+      "boston-pizza-tropical-chicken",
+      "boston-pizza-boston-royal",
+      "boston-pizza-great-white-north",
+      "boston-pizza-montr-al-smoked-meat"
+    ]
+  },
+  {
+    "shop": "OTTO",
+    "city": "Portland, ME",
+    "url": "https://www.ottoportland.com/menu",
+    "recipeIds": [
+      "otto-otto-four-cheese",
+      "otto-pasta-alla-vodka",
+      "otto-butternut-squash-ricotta-cranberry",
+      "otto-buffalo-cauliflower-scallion-blue-cheese",
+      "otto-roasted-eggplant-zucchini-tomatoes-basil",
+      "otto-ricotta-basil",
+      "otto-spinach-kalamata-olive-roasted-garlic",
+      "otto-spinach-artichoke",
+      "otto-mashed-potato-bacon-scallion",
+      "otto-pesto-cup-char-pepperoni",
+      "otto-meatball-ricotta-basil",
+      "otto-salami-capicola-mortadella-banana-peppers",
+      "otto-spicy-pulled-pork-with-scallion",
+      "otto-pulled-pork-jalape-o-pineapple",
+      "otto-buffalo-chicken-blue-cheese-scallion",
+      "otto-sausage-vidalia-onion",
+      "otto-hot-honey-cup-char-pepperoni-goat-cheese",
+      "otto-meatball-sausage-pepperoni-bacon",
+      "otto-fresh-pineapple-bacon-hot-honey"
+    ]
+  },
+  {
+    "shop": "Pizza My Heart",
+    "city": "California",
+    "url": "https://www.pizzamyheart.com/menu/",
+    "recipeIds": [
+      "pizza-my-heart-big-sur",
+      "pizza-my-heart-mushroom-magic-limited-time-only",
+      "pizza-my-heart-cowell-s-combo",
+      "pizza-my-heart-maui-wowie",
+      "pizza-my-heart-maverick-s",
+      "pizza-my-heart-sunset-beach",
+      "pizza-my-heart-davenport",
+      "pizza-my-heart-doheny-sweet-heat",
+      "pizza-my-heart-wingnut-s",
+      "pizza-my-heart-d-lex-chicken-bacon",
+      "pizza-my-heart-watsonville-apple",
+      "pizza-my-heart-fort-point",
+      "pizza-my-heart-depot-hill",
+      "pizza-my-heart-pleasure-point",
+      "pizza-my-heart-manresa",
+      "pizza-my-heart-pesto",
+      "pizza-my-heart-little-sur",
+      "pizza-my-heart-prima",
+      "pizza-my-heart-the-hook",
+      "pizza-my-heart-castroville",
+      "pizza-my-heart-linda-mar",
+      "pizza-my-heart-virgin-creek"
+    ]
+  },
+  {
+    "shop": "Pizza Plus",
+    "city": "Australia",
+    "url": "https://pizzaplus.com.au/menu",
+    "recipeIds": [
+      "pizza-plus-cheese",
+      "pizza-plus-bbq-chicken",
+      "pizza-plus-mexican",
+      "pizza-plus-meat-lovers",
+      "pizza-plus-vegetarian",
+      "pizza-plus-supreme",
+      "pizza-plus-yiros-special",
+      "pizza-plus-nick-s-special",
+      "pizza-plus-giorgio-s-special",
+      "pizza-plus-spicy-mushroom-special",
+      "pizza-plus-seafood-special"
+    ]
+  },
+  {
+    "shop": "The Pizza Boys",
+    "city": "Australia",
+    "url": "https://www.thepizzaboys.com.au/packagesandmenu/",
+    "recipeIds": [
+      "the-pizza-boys-mexicana",
+      "the-pizza-boys-vegetarian",
+      "the-pizza-boys-bbq-meat-lovers",
+      "the-pizza-boys-supreme",
+      "the-pizza-boys-bbq-chicken",
+      "the-pizza-boys-peri-peri-chicken",
+      "the-pizza-boys-spicy-meat-lovers",
+      "the-pizza-boys-smokey-chipotle-beef",
+      "the-pizza-boys-classic-prawn",
+      "the-pizza-boys-chilli-prawn",
+      "the-pizza-boys-veggie-delight",
+      "the-pizza-boys-biscoff-banana"
+    ]
+  },
+  {
+    "shop": "Pizza Pros",
+    "city": "Canada",
+    "url": "https://www.pizzapros.ca/menu",
+    "recipeIds": [
+      "pizza-pros-spicy-kabob",
+      "pizza-pros-bruschetta-pizza",
+      "pizza-pros-greek",
+      "pizza-pros-meat-lovers",
+      "pizza-pros-spicy-vegiterian",
+      "pizza-pros-supreme",
+      "pizza-pros-tandoori-chicken",
+      "pizza-pros-vegiterian",
+      "pizza-pros-grilled-chicken",
+      "pizza-pros-hawaiian"
+    ]
+  },
+  {
+    "shop": "Pieology",
+    "city": "USA",
+    "url": "https://pieology.com/menu/",
+    "recipeIds": [
+      "pieology-margherita-pizza",
+      "pieology-chicken-bacon-ranch-pizza",
+      "pieology-mega-meat-pizza",
+      "pieology-fire-grilled-bbq-chicken-pizza",
+      "pieology-fiery-buffalo-chicken-pizza",
+      "pieology-alfredo-bacon-chicken-abc-pizza",
+      "pieology-veggie-pesto-pizza",
+      "pieology-combination-pizza"
+    ]
+  },
+  {
+    "shop": "Pizza East",
+    "city": "London",
+    "url": "https://www.pizzaeast.com/system/files/032024/65e845271cb7110f9300000f/original/ALC_PE_Shoreditch_Spring_2026.pdf?1776273341=#page=1",
+    "recipeIds": [
+      "pizza-east-carbonara",
+      "pizza-east-cinque-formaggi",
+      "pizza-east-nduja-honey",
+      "pizza-east-wild-mushrooms",
+      "pizza-east-mortadella-ricotta-pistachio",
+      "pizza-east-smoked-ham-pineapple",
+      "pizza-east-spicy-diavola",
+      "pizza-east-zucchini"
+    ]
+  },
+  {
+    "shop": "r/Pizza",
+    "city": "Community",
+    "url": "https://www.reddit.com/r/Pizza/comments/1vrwm9b",
+    "recipeIds": [
+      "r-pizza-prawn-scampi"
+    ]
+  },
+  {
+    "shop": "r/Pizza",
+    "city": "Community",
+    "url": "https://www.reddit.com/r/Pizza/comments/1phhq5i",
+    "recipeIds": [
+      "r-pizza-eggplant-parm"
+    ]
+  },
+  {
+    "shop": "r/Pizza",
+    "city": "Community",
+    "url": "https://www.reddit.com/r/Pizza/comments/12e346u",
+    "recipeIds": [
+      "r-pizza-ricotta-eggplant"
+    ]
+  },
+  {
+    "shop": "r/Pizza",
+    "city": "Community",
+    "url": "https://www.reddit.com/r/Pizza/comments/1xangnl",
+    "recipeIds": [
+      "r-pizza-prawn-soppressata"
+    ]
+  },
+  {
+    "shop": "Pizza Bros",
+    "city": "Erskineville",
+    "url": "https://imperialerskineville.com.au/eat-drink/",
+    "recipeIds": [
+      "pizza-bros-margho-picasso",
+      "pizza-bros-rick-and-morty",
+      "pizza-bros-sassy-sausage",
+      "pizza-bros-cacio-e-pepe",
+      "pizza-bros-hot-honey",
+      "pizza-bros-waterworld",
+      "pizza-bros-joey-pepperoni",
+      "pizza-bros-quality-beast",
+      "pizza-bros-marty-salami"
+    ]
+  }
+]
