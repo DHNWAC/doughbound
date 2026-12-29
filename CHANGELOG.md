@@ -1,5 +1,10 @@
 # Changes
 
+## Website, December 2026
+
+- A front door: "Continue as guest" keeps nothing, "Continue as Me" signs in and keeps your kitchen.
+- Guests see no prices, costs or dollar figures.
+
 ## 2.4, December 2026
 
 - The kitchen is rebuilt from scratch as a rainy evening in Italy: a wood fire, string lights, candlelight and rain on the lane outside. It is the same size and the same things are in the same places.

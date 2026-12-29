@@ -28,6 +28,24 @@ function serve() {
   return new Promise((ok) => server.listen(0, '127.0.0.1', () => ok(server)));
 }
 
+/* Walks every page and pop-up with a night on the go and a night closed: no dollars, and no talk of them. */
+async function noMoney(p) {
+  await p.evaluate(() => { const n = newNight({ count: 2 }); n.id = 'nx'; n.line = [line(MENU[0]), line(MENU[1])]; const d = newNight({ count: 1 }); d.id = 'dx'; d.line = [line(MENU[2])]; S.nights = [n, d]; archive(d); save(); });
+  const money = () => p.evaluate(() => (document.body.innerText.match(/.{0,30}(\$\s?\d|\bprices?\b|\bcosts?\b|\bmoney\b|cheap|dollar).{0,20}/gi) || []));
+  for (const at of ['home', 'collection', 'deal', 'nights', 'nights/nx/menu', 'nights/nx/shop', 'nights/nx/dough', 'nights/nx/remember', 'nights/dx', 'nights/bakes', 'nights/best', 'lab', 'maker', 'maker/fridge', 'maker/pairs', 'prices', 'ledger']) {
+    await p.evaluate((at) => show(...at.split('/')), at);
+    assert.deepEqual(await money(), [], at);
+  }
+  for (const s of ['settings()', 'detail(MENU[0])', 'nutrition(MENU[0])', 'addPizza({ ...S.nights.find((n) => n.id === "nx"), line: [] })', 'tweak(S.nights.find((n) => n.id === "nx"), S.nights.find((n) => n.id === "nx").line[0])', 'dealSpots({ ...S.nights.find((n) => n.id === "nx"), line: [] })', 'optimise(S.nights.find((n) => n.id === "nx"))', 'editProduct("")', 'editProduct("Mozzarella")', 'shelfNotes()']) {
+    await p.evaluate((s) => { show('collection'); eval(s); }, s);
+    assert.deepEqual(await money(), [], s);
+    await p.evaluate(() => closeSheets());
+  }
+  await p.evaluate(() => show('home'));
+  assert.equal(await p.locator('[data-spot="ledger"]').count(), 0, 'no Prices spot in the kitchen');
+  await p.evaluate(() => { S.nights = []; refresh(); });
+}
+
 test('the front door: a guest keeps nothing, Me signs in and keeps it', async () => {
   process.env.ME_USERNAME = 'cook';
   process.env.ME_PASSWORD = 'a-test-password';
@@ -52,6 +70,7 @@ test('the front door: a guest keeps nothing, Me signs in and keeps it', async ()
     await button('Continue as guest').click();
     await inside('guest');
     assert.equal(await p.locator('#savestate').innerText(), 'Guest, not saved');
+    await noMoney(p);
     await like();
     assert.deepEqual(await favs(), ['margherita']);
     assert.equal(await p.evaluate(async () => (await indexedDB.databases()).length), 0, 'a guest makes no database');
@@ -66,6 +85,9 @@ test('the front door: a guest keeps nothing, Me signs in and keeps it', async ()
     await p.getByRole('alert').filter({ hasText: 'not right' }).waitFor();
     await signIn(' Cook ', 'a-test-password');
     await inside('saved');
+    await p.evaluate(() => show('prices'));
+    assert.equal(await p.evaluate(() => route.name), 'prices', 'money stays on for Me');
+    assert.ok(await p.evaluate(() => priced() && /\$\d/.test(document.querySelector('main').innerText)));
     await like();
     await p.waitForFunction(() => store.state === 'saved' && !store.dirty);
 

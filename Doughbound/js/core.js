@@ -63,7 +63,7 @@ function diet(p) {
     dairy = any('d'), nuts = any('n');
   const checks = [];
   for (const [k, x] of list) {
-    if (x.f.includes('u')) checks.push([k, 'You have not said what is in this one. Set it in Prices.']);
+    if (x.f.includes('u')) checks.push([k, 'You have not said what is in this one.' + (typeof store !== 'undefined' && store.guest ? '' : ' Set it in Prices.')]);
     else {
       if (x.f.includes('?')) checks.push([k, k === 'Meatballs' ? 'Often a pork and beef mix. Treated as pork until you check.' : /sausage/i.test(k) ? 'Meat, casing and fillers change by brand. Read the pack.' : 'Contents change by brand. Read the label.']);
       if (x.f.includes('r') && !meat) checks.push([k, 'Traditionally made with animal rennet, so some vegetarians avoid it.']);

@@ -139,7 +139,7 @@ let lastDeal = null, justAdded = [];
 function dealSpots(n) {
   const k = n.count - n.line.length;
   if (k < 1) return toast(fullUp(n));
-  sheet('Deal me ' + plural(k, 'pizza'), () => html`<p>${n.line.length ? 'The ' + plural(n.line.length, 'pizza') + ' you picked stay put.' : 'Set any filters you like.'}</p>${dealFilters()}${tickbox('Keep the shopping cheap', 'dcheap', spot.cheap, (v) => (spot.cheap = v), 'Leans to pizzas that share what is already on the list')}<div class="row end">${btn('Deal ' + plural(k, 'pizza'), () => dealNow(n), { ic: 'deal', cls: 'gold big' })}</div>`, { cls: 'small' });
+  sheet('Deal me ' + plural(k, 'pizza'), () => html`<p>${n.line.length ? 'The ' + plural(n.line.length, 'pizza') + ' you picked stay put.' : 'Set any filters you like.'}</p>${dealFilters()}${tickbox(store.guest ? 'Keep the shopping short' : 'Keep the shopping cheap', 'dcheap', spot.cheap, (v) => (spot.cheap = v), 'Leans to pizzas that share what is already on the list')}<div class="row end">${btn('Deal ' + plural(k, 'pizza'), () => dealNow(n), { ic: 'deal', cls: 'gold big' })}</div>`, { cls: 'small' });
 }
 function dealNow(n) {
   const added = fill(n, dealPool(), spot.cheap);

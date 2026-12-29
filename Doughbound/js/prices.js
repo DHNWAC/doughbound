@@ -18,7 +18,7 @@ const FLAGS = [['p', 'Pork'], ['m', 'Other meat'], ['f', 'Fish'], ['s', 'Shellfi
 function editProduct(k, name = '', then) {
   const old = k ? prod(k) : [100, 2, ...FALLBACK.slice(2)], f = facts(k), known = k && !f.unknown, set = new Set(known ? f.f.replace(/[u?]/g, '') : '');
   let told_ = !!known;
-  sheet(k || 'New ingredient', () => html`${k ? '' : field('Name', 'pk', name, { type: 'text', attrs: 'data-first maxlength="80"', fn: (v) => (name = v) })}<div class="fields two">${field('Pack size', 'pg0', old[0], { unit: 'g', min: 0.01, hint: 'What you can use. Drained weight for jars.' })}${field('Pack price', 'pp0', old[1], { unit: '$' })}</div>
+  sheet(k || 'New ingredient', () => html`${k ? '' : field('Name', 'pk', name, { type: 'text', attrs: 'data-first maxlength="80"', fn: (v) => (name = v) })}<div class="fields two">${field('Pack size', 'pg0', old[0], { unit: 'g', min: 0.01, hint: 'What you can use. Drained weight for jars.' })}${store.guest ? '' : field('Pack price', 'pp0', old[1], { unit: '$' })}</div>
     <h3>What is in it?</h3><p class="tiny">This decides whether a pizza counts as vegetarian, pork-free and so on. Read the label.</p><div class="ticks">${FLAGS.map(([c, t]) => tickbox(t, 'fl-' + c, set.has(c), (v) => { if (v) set.add(c); else set.delete(c); told_ = true; const e = $('#fl-none'); if (e) e.checked = !set.size; }))}${tickbox('None of these', 'fl-none', told_ && !set.size, (v) => { told_ = true; if (v) { set.clear(); for (const [c] of FLAGS) $('#fl-' + c).checked = false; } })}</div>
     <details><summary>Nutrition per 100 g</summary><div class="fields three">${NUTRIENTS.map((t, j) => field(t, 'n' + j, round(old[j + 2], 2)))}</div></details><div class="fields two">${field('Shop', 'pshop', old[10] || '', { type: 'text' })}${field('Link', 'plink', old[12] || '', { type: 'url' })}</div>
     <div class="row spread">${k && own(S.products, k) && own(PRODUCTS, k) ? btn('Back to ours', () => { delete S.products[k]; delete S.diet[k]; closeSheets(); touch(); }, { ic: 'undo' }) : html`<span></span>`}${btn('Save', () => {
@@ -28,7 +28,7 @@ function editProduct(k, name = '', then) {
       const g = num('pg0'), link = val('plink');
       if (!(g > 0)) return toast('The pack size has to be more than zero.');
       if (link && !/^https?:\/\//.test(link)) return toast('A link starts with https://');
-      const z = [g, num('pp0'), ...NUTRIENTS.map((_, j) => num('n' + j)), val('pshop'), 'yours', link];
+      const z = [g, store.guest ? old[1] : num('pp0'), ...NUTRIENTS.map((_, j) => num('n' + j)), val('pshop'), 'yours', link];
       if (k && (z[0] !== old[0] || z[1] !== old[1])) S.priceLog.push({ k, date: stamp(Date.now()), old: [...old, '', '', ''].slice(0, 13), z });
       S.products[key] = z;
       if (told_) S.diet[key] = [...set].join('') + (set.has('p') && !set.has('m') ? 'm' : '');

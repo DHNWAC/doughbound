@@ -8,7 +8,7 @@ const raw = (s) => new Raw(String(s)),
   html = (t, ...v) => raw(t.reduce((a, s, j) => a + s + (j < v.length ? put(v[j]) : ''), ''));
 
 /* ---------- words and numbers ---------- */
-const priced = () => !S.hidePrices; // Settings can hide every dollar figure; ask before drawing one
+const priced = () => !store.guest && !S.hidePrices; // guests see no money, and Settings can hide it; ask before drawing a dollar figure
 const cash = (n) => (n < -0.004 ? '-$' : '$') + Math.abs(n).toFixed(2),
   plural = (n, one, many = one + 's') => n + ' ' + (n === 1 ? one : many),
   DAY = (d) => { const a = new Date(d), b = new Date(); a.setHours(0, 0, 0, 0); b.setHours(0, 0, 0, 0); return Math.round((a - b) / 864e5); },
@@ -187,6 +187,7 @@ let route = { name: 'home', a: '', b: '' };
 function show(name, a = '', b = '', { keep = false, push = true } = {}) {
   /* names used by older links */
   if (name === 'ledger') name = 'prices';
+  if (name === 'prices' && store.guest) name = 'home';
   if (name === 'journal') [name, a] = [a === 'freezer' || a === 'batches' ? 'lab' : 'nights', a || 'bakes'];
   if (name === 'lab') a = undefined;
   if (!views[name]) name = 'home';
