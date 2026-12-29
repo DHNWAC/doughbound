@@ -44,7 +44,7 @@ const Door = (() => {
         box.querySelector('#door-pass')?.focus();
       }
       function draw() {
-        render(box, () => html`<div class="paper">${tomato()}<h1>Doughbound</h1>${signing ? html`<form${onSubmit(signIn)}>
+        render(box, () => html`<div class="paper">${ginoFace()}<h1>Doughbound</h1>${signing ? html`<form${onSubmit(signIn)}>
             <label class="field"><span class="lab">Username</span><span class="box"><input id="door-name" name="username" value="${name}" autocomplete="username" autocapitalize="none" spellcheck="false" required></span></label>
             <label class="field"><span class="lab">Password</span><span class="box"><input id="door-pass" name="password" type="password" autocomplete="current-password" required></span></label>
             ${problem && html`<p class="note bad" role="alert"><span>${problem}</span></p>`}

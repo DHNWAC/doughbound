@@ -147,6 +147,19 @@ test('ball fermentation: a short rest, balls early, then the long wait', () => {
   assert.deepEqual(keys('{...base(),time:tonight(40)}').slice(0, 3), ['mix', 'rest', 'ball']);
 });
 
+test('a dealt hand is varied: no two with the same main topping, and dealing again brings something else', () => {
+  const A = load();
+  A.run('var seed=7;var rnd=()=>((seed=(seed*48271)%2147483647)/2147483647)');
+  A.run('var deal=(keep,before=[],cheap=false)=>{const n=newNight({count:5,target:[0,0,0]});fill(n,MENU.filter(p=>p.ingredients.length&&baseOf(p)!=="sweet"&&keep(diet(p))),cheap,rnd,before);return n.line.map(l=>by(l.id))}');
+  for (const keep of ['() => true', 'd => d.vegetarian', 'd => d.porkFree', 'd => d.spicy', 'd => !d.vegetarian && !d.seafood', 'd => d.seafood']) {
+    /* where the filter leaves few kinds of pizza, the next hand is allowed to repeat some */
+    const kinds = A.get(`new Set(MENU.filter(p=>(${keep})(diet(p))).map(p=>seenAs(p).head)).size`), spare = kinds < 12 ? 4 : 0;
+    const same = A.get(`(()=>{let bad=0;for(let h=0;h<40;h++){const a=deal(${keep},[],h%4===0),b=deal(${keep},a),heads=new Set(a.map(p=>seenAs(p).head));if(heads.size<a.length)bad++;if(b.filter(p=>heads.has(seenAs(p).head)).length>${spare})bad++}return bad})()`);
+    assert.ok(same <= 2, keep + ': ' + same + ' hands with a repeat');
+  }
+  assert.ok(A.get('twins(by("margherita"),by("marinara"))'));
+  assert.equal(A.get('deal(d=>d.vegan).length'), A.get('Math.min(5,MENU.filter(p=>diet(p).vegan&&baseOf(p)!=="sweet").length)'), 'too few to vary still deals what there is');
+});
 test('the quick price matches the real list, swaps save what they say, and filling keeps your picks', () => {
   const A = load();
   A.run('var N=newNight({count:5});N.line=[line(by("prawn")),line(MENU[1]),line(MENU[30]),line(MENU[60])]');

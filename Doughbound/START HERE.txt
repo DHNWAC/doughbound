@@ -22,7 +22,7 @@ Gino cooks and sells pizzas on the home screen, starting with the ones picked fo
 Click a neighbour at the window, or a pizza, to see what it is. Click Gino or the cat to say hello.
 
 CAN'T DECIDE?
-"Deal Me" (or the oven in the kitchen) picks one for you, within any filters you set.
+"Deal me a pizza" (on Collection, or the oven in the kitchen) picks one for you, within any filters you set.
 
 SOUND
 Music plays each time you open the app, in a random order. "Sound on" at the top right mutes the music

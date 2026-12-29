@@ -2,7 +2,7 @@
 /* The kitchen. js/world.js draws the living room on a canvas; the things you can click, the clock, the chalkboard and your
    pizzas in frames are laid over it here. */
 const SPOTS = {
-  quick_bake: ['Deal me a pizza', 'Not sure? Let chance pick', () => show('deal')], pizza_nights: ['Pizza nights', 'Pick, shop, make dough, remember', () => show('nights')],
+  quick_bake: ['Deal me a pizza', 'Not sure? Let chance pick', () => dealMe()], pizza_nights: ['Pizza nights', 'Pick, shop, make dough, remember', () => show('nights')],
   dough_lab: ['Dough lab', 'Weigh and time your dough', () => show('lab')], pizza_maker: ['Pizza maker', 'Build your own', () => show('maker')],
   collection: ['Collection', 'Every pizza card', () => show('collection')], ledger: ['Prices', 'What it all costs', () => show('prices')],
 };
@@ -37,6 +37,7 @@ let entering = false;
 function enter(k) {
   const el = $('.roomart'), c = WORLD.spots[k].centre, go = SPOTS[k][2];
   if (entering) return;
+  if (k === 'quick_bake') return go(); // a pop-up over the kitchen, so there is nowhere to lean into
   if (S.calm || !el || matchMedia('(prefers-reduced-motion: reduce)').matches) return go();
   entering = true;
   cue('door');

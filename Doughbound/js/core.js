@@ -371,19 +371,67 @@ function thrift(n, by = 'cost', limit = 4) {
   for (const x of found.sort((a, b) => b.score - a.score)) if (out.length < limit && !out.some((y) => y.j === x.j || y.p.id === x.p.id)) out.push(x);
   return out;
 }
-/* Fills the empty spots from `from`, meeting what the night asks for first. `cheap` leans to what is already on the list. */
-function fill(n, from, cheap, rnd = Math.random) {
+/* ---------- variety: a hand should not be the same pizza five times ---------- */
+/* Toppings that look and taste the same in a hand count as one thing. */
+const KIN = [[/pepperoni|salami/i, 'salami'], [/\bham$/i, 'ham'], [/prosciutto|speck/i, 'prosciutto'], [/bacon|pancetta|guanciale/i, 'bacon'], [/sausage|meatball/i, 'sausage'], [/chicken(?! ham)/i, 'chicken'], [/olives/i, 'olives'], [/onion|leek/i, 'onion']];
+const kin = (k) => KIN.find(([re]) => re.test(k))?.[1] || k;
+/* What nearly every pizza has, or what you would hardly notice: it never makes two pizzas different. */
+const QUIET = new Set(['Water', 'Salt', 'Olive oil', 'Tomato sauce', 'Tomato', 'Cherry tomato', 'Mozzarella', 'Fior di latte', 'Bocconcini', 'Cheese blend', 'Provolone', 'Parmesan', 'Grana Padano', 'Pecorino', 'Garlic', 'Chilli']);
+const PROTEIN = new Set(['Meat', 'Deli', 'Seafood']);
+const seenCache = new WeakMap();
+/* head is the main thing on it ('plain' when there is nothing but sauce, cheese and herbs), has is everything you notice */
+function seenAs(p) {
+  let v = seenCache.get(p.ingredients);
+  if (v) return v;
+  const seen = p.ingredients.map(([k, g]) => ({ k, g, a: facts(k).a })).filter((x) => !QUIET.has(x.k) && !['Herbs', 'Nuts', 'Sauces', 'Flour', 'Baking'].includes(x.a));
+  const drizzle = /honey|syrup|balsamic|truffle|breadcrumbs|hot sauce/i, weigh = (a) => [...a].sort((x, y) => y.g - x.g)[0];
+  const main = weigh(seen.filter((x) => PROTEIN.has(x.a) || x.k === 'Anchovies')) || weigh(seen.filter((x) => x.a !== 'Cheese' && x.a !== 'Dairy' && !drizzle.test(x.k))) || weigh(seen.filter((x) => x.a === 'Cheese'));
+  v = {
+    head: main ? kin(main.k) : 'plain', has: new Set(seen.filter((x) => !drizzle.test(x.k)).map((x) => kin(x.k))),
+    meat: new Set(seen.filter((x) => PROTEIN.has(x.a)).map((x) => kin(x.k))), base: baseOf(p), bare: !main || main.a === 'Cheese', // nothing but sauce, cheese and herbs
+  };
+  seenCache.set(p.ingredients, v);
+  return v;
+}
+const overlap = (a, b) => { let n = 0; for (const x of a) if (b.has(x)) n++; return n / (a.size + b.size - n || 1); };
+/* two pizzas that would feel like the same one: the same main topping, mostly the same toppings, or just cheese on the same base */
+const twins = (p, q) => { const a = seenAs(p), b = seenAs(q); return a.head === b.head || overlap(a.has, b.has) >= 0.5 || (a.bare && b.bare && a.base === b.base); };
+function closeness(p, q) {
+  const a = seenAs(p), b = seenAs(q);
+  return (twins(p, q) ? 10 : 0) + 4 * overlap(a.has, b.has) + ([...a.meat].some((x) => b.meat.has(x)) ? 1.5 : 0) + (a.base === b.base ? 0.5 : 0);
+}
+/* Picks one of `pool` to go beside `hand`, leaning away from `before` (what was dealt last time). When the filters leave
+   only look-alikes, it takes the least alike. */
+function pickVaried(pool, hand, before = [], rnd = Math.random) {
+  let a = pool.filter((p) => !hand.some((q) => twins(p, q)));
+  if (!a.length) {
+    const score = pool.map((p) => sum(hand.map((q) => closeness(p, q)))), least = Math.min(...score);
+    a = pool.filter((p, j) => score[j] <= least + 0.5);
+  }
+  const fresh = a.filter((p) => !before.some((q) => twins(p, q)));
+  if (fresh.length) a = fresh;
+  /* each main topping gets a fair go, so the many ham and pepperoni pizzas do not crowd out the rest */
+  const many = new Map();
+  for (const p of a) many.set(seenAs(p).head, (many.get(seenAs(p).head) || 0) + 1);
+  const weight = a.map((p) => 1 / Math.sqrt(many.get(seenAs(p).head)) / (1 + sum(hand.map((q) => closeness(p, q)))) ** 2);
+  let r = rnd() * sum(weight);
+  return a.find((p, j) => (r -= weight[j]) < 0) || a.at(-1);
+}
+
+/* Fills the empty spots from `from`, meeting what the night asks for first, and keeping the hand varied. `cheap` leans to
+   what is already on the list, among pizzas that are still different. `before` is the hand being dealt again. */
+function fill(n, from, cheap, rnd = Math.random, before = []) {
   const added = [];
   while (n.line.length < n.count) {
-    const on = new Set(n.line.map((l) => l.id)), mine = n.line.map((l) => diet(pizzaOf(l, n)));
+    const on = new Set(n.line.map((l) => l.id)), hand = n.line.map((l) => pizzaOf(l, n)), mine = hand.map(diet);
     let a = from.filter((p) => !on.has(p.id));
     for (const i of [0, 2, 1]) if (mine.filter((d) => d[TARGETS[i]]).length < n.target[i]) { const b = a.filter((p) => diet(pizzaOf({ id: p.id }, n))[TARGETS[i]]); if (b.length) { a = b; break; } }
     if (!a.length) break;
-    let p;
+    let p = pickVaried(a, hand, before, rnd);
     if (cheap) {
-      const price_ = basket(n, n.line), some = a.map((x) => [rnd(), x]).sort((x, y) => x[0] - y[0]).slice(0, 160).map(([, x]) => [price_(pizzaOf({ id: x.id }, n)).total, x]).sort((x, y) => x[0] - y[0]).slice(0, 6);
-      p = some[Math.floor(rnd() * some.length)][1];
-    } else p = a[Math.floor(rnd() * a.length)];
+      const price_ = basket(n, n.line), some = [p, ...Array.from({ length: 5 }, () => pickVaried(a, hand, before, rnd))];
+      p = some.map((x) => [price_(pizzaOf({ id: x.id }, n)).total, x]).sort((x, y) => x[0] - y[0])[0][1];
+    }
     const l = line(p);
     n.line.push(l);
     added.push(l);

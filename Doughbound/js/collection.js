@@ -45,7 +45,7 @@ function filterHud() {
       ${choose('Show', 'fset', [['', 'All cards'], ['fav', 'Favourites'], ['new', 'Not baked yet'], ['baked', 'Baked before'], ['mine', 'My own pizzas'], ['checked', 'Checked against the menu']], f.set, (v) => setFilt({ set: v }))}
       ${choose('Kitchen', 'fshop', [['', 'All kitchens'], ...shops], f.shop, (v) => setFilt({ shop: v }))}
       ${choose('Order', 'fsort', Object.keys(SORTS).filter((k) => priced() || k !== 'Cheapest first'), f.sort, (v) => setFilt({ sort: v }))}<div id="clearall" ${busy ? '' : raw('hidden')}>${btn('Clear filters', () => { clearFilt(); setFilt({}); }, { ic: 'undo', cls: 'full' })}</div>`)}
-    <div class="stackrow">${btn('Deal me a pizza', () => show('deal'), { ic: 'deal', cls: 'gold big' })}${btn('Browse by kitchen', kitchens, { ic: 'shop' })}</div>`;
+    <div class="stackrow">${btn('Deal me a pizza', dealMe, { ic: 'deal', cls: 'gold big' })}${btn('Browse by kitchen', kitchens, { ic: 'shop' })}</div>`;
 }
 function results() {
   const a = found(), part = a.slice(0, shown), url = filt.shop && a[0]?.url;
@@ -121,7 +121,7 @@ function nutrition(p) {
 }
 
 /* ---------- Deal Me: for when you can't decide. Planning a night never does this for you. ---------- */
-const dealer = { diet: '', shop: '', set: '', with: '', without: '', id: '' };
+const dealer = { diet: '', shop: '', set: '', with: '', without: '', id: '', last: [] };
 function dealPool() {
   const f = dealer, must = words(f.with), never = words(f.without).concat(words(S.dislikes));
   return all().filter((p) => p.ingredients.length && (!f.diet || diet(p)[f.diet]) && (!f.shop || p.shop === f.shop) &&
@@ -131,7 +131,8 @@ function dealPool() {
 function dealOne() {
   const pool = dealPool(), a = pool.length > 1 ? pool.filter((p) => p.id !== dealer.id) : pool;
   if (!a.length) return toast('Nothing matches those filters. Loosen one and try again.');
-  dealer.id = a[Math.floor(Math.random() * a.length)].id;
+  dealer.id = pickVaried(a, [], dealer.last.map(by).filter(Boolean)).id;
+  dealer.last = [dealer.id, ...dealer.last].slice(0, 4);
   cue('deal');
   redraw('dealt', dealtCard);
 }
@@ -141,7 +142,7 @@ function dealtCard() {
   if (!p) return nothing('Not sure what to make?', 'Set any filters you like, then press Deal me a pizza.', btn('Deal me a pizza', dealOne, { ic: 'deal', cls: 'gold big' }), 'gino');
   return html`<div class="dealt-one">${card(p, { cls: 'large', sub: p.shop })}<div class="dealt-side">${paper(recipeSlip(p, true))}<div class="row mid">${btn('Deal another', dealOne, { ic: 'repeat', cls: 'gold big' })}${btn('Add to a night', () => addToNight(p), { ic: 'plus', cls: 'red' })}${btn('Full recipe', () => detail(p), { ic: 'cards' })}</div></div></div>`;
 }
-/* The filters, used on the Deal Me page and when a night asks for its empty spots to be dealt. */
+/* The filters, used in the Deal Me pop-up and when a night asks for its empty spots to be dealt. */
 function dealFilters() {
   const shops = [...new Set(MENU.map((p) => p.shop))].sort((a, b) => a.localeCompare(b));
   const set = (k) => (v) => { dealer[k] = v; redraw('dealcount', dealtCount); };
@@ -152,5 +153,4 @@ function dealFilters() {
     ${field('Leave out', 'dwithout', dealer.without, { type: 'text', attrs: 'data-live="1" placeholder="olives, anchovies"', fn: set('without') })}
     <div id="dealcount" data-sub>${dealtCount()}</div>`;
 }
-views.deal = () => screen(html`${heading('Deal Me', 'Let chance pick one when you can\'t decide')}${slab(dealFilters())}<div class="stackrow">${btn('Deal me a pizza', dealOne, { ic: 'deal', cls: 'gold big' })}</div>`, html`<div id="dealt" data-sub>${dealtCard()}</div>`, 'wallbg');
-views.deal.title = 'Deal Me';
+const dealMe = () => sheet('Deal Me', () => html`<div class="dealpop"><div class="dealfilters">${dealFilters()}</div><div id="dealt" data-sub>${dealtCard()}</div></div>`, { cls: 'wide' });

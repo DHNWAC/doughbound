@@ -4,6 +4,10 @@
 
 - A front door: "Continue as guest" keeps nothing, "Continue as Me" signs in and keeps your kitchen.
 - Guests see no prices, costs or dollar figures.
+- Dealt pizzas are properly varied: a hand does not repeat a main topping, and dealing again brings something else. "Keep the shopping cheap" is now off unless you tick it.
+- "Deal Me" is a pop-up on Collection (and from the oven in the kitchen) instead of a tab.
+- The logo and icons are a pixel Gino.
+- "Dealt 5 pizzas" and its Undo sit beside the buttons, not over the cards.
 
 ## 2.4, December 2026
 

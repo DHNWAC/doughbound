@@ -108,7 +108,7 @@ function menuStep(n) {
     ${c.miss.length ? note(html`<b>${bad ? 'Not there yet:' : 'To go:'}</b> ${c.miss.join(', ')}.`, bad ? 'bad' : '') : note('This menu does everything you asked.', 'good')}
     <div class="stackrow">${btn(full ? 'All ' + n.count + ' picked' : 'Pick a pizza', () => addPizza(n), { ic: full ? 'tick' : 'plus', cls: 'gold big', off: full })}</div>`;
   const spots = n.line.length + c.short;
-  const stage = html`<div class="stagebar"><p><b class="num">${n.line.length}</b> of ${n.count} picked.${n.line.length > 1 ? ' Drag to change the baking order. Right-click a pizza for more.' : ''}</p>${c.short ? btn(c.short === n.count ? 'Deal me all ' + n.count : c.short === 1 ? 'Deal me the last one' : 'Deal me the other ' + c.short, () => dealSpots(n), { ic: 'deal', cls: 'gold' }) : ''}${dealt.length ? btn('Deal those again', () => dealAgain(n), { ic: 'repeat' }) : ''}${n.line.length > 1 ? btn('Optimise', () => optimise(n), { ic: 'scale' }) : ''}${n.line.length ? btn('To the shops', () => show('nights', n.id, 'shop'), { ic: 'right', cls: 'red' }) : ''}</div>
+  const stage = html`<div class="stagebar"><p><b class="num">${n.line.length}</b> of ${n.count} picked.${n.line.length > 1 ? ' Drag to change the baking order. Right-click a pizza for more.' : ''}</p>${c.short ? btn(c.short === n.count ? 'Deal me all ' + n.count : c.short === 1 ? 'Deal me the last one' : 'Deal me the other ' + c.short, () => dealSpots(n), { ic: 'deal', cls: 'gold' }) : ''}${dealt.length ? btn('Deal those again', () => dealAgain(n), { ic: 'repeat' }) : ''}${dealt.length && lastDeal.said ? html`<span class="dealtnote" role="status">${lastDeal.said}${btn('Undo', lastDeal.undo, { ic: 'undo', cls: 'mini' })}</span>` : ''}${n.line.length > 1 ? btn('Optimise', () => optimise(n), { ic: 'scale' }) : ''}${n.line.length ? btn('To the shops', () => show('nights', n.id, 'shop'), { ic: 'right', cls: 'red' }) : ''}</div>
     <div class="cards hand" style="--cols:${spots < 5 ? spots : spots < 11 ? Math.ceil(spots / 2) : 6}">${n.line.map((l, j) => { const p = pizzaOf(l, n); const off = () => { const at = n.line.indexOf(l); if (at < 0) return; n.line.splice(at, 1); touch(); toast(p.name + ' is off the menu.', () => { if (n.line.length < n.count) n.line.splice(at, 0, l); touch(); }); };
       return html`<div class="slot ${justAdded.includes(l) ? 'fresh' : ''}" draggable="true" data-slot="${j}" style="--j:${j}"${onDrop((e) => { e.preventDefault(); moveLine(n, dragged, j); })}${ctx(() => [['Take off this night', off, 'x', 'red'], ['Pick another instead', () => addPizza(n, l), 'repeat'], ['Change it for tonight', () => tweak(n, l), 'pen'], by(l.id) && ['Recipe card', () => detail(by(l.id)), 'cards']])}>${card(p, { heart: false, menu: false, click: () => tweak(n, l), sub: p.shop + (p.changed ? ', changed' : ''), foot: priced() ? html`<p class="cardprice num">${cash(linePrice(l, n))}</p>` : '' })}<div class="cardtools">${iconBtn('repeat', 'Pick another instead of ' + p.name, () => addPizza(n, l))}${iconBtn('pen', 'Change ' + p.name + ' for tonight', () => tweak(n, l))}${iconBtn('x', 'Remove ' + p.name, off)}</div></div>`; })}
       ${Array.from({ length: c.short }, () => html`<button type="button" class="emptyslot"${on(() => addPizza(n))}>${icon('plus')}<span>Pick a pizza</span></button>`)}</div>`;
@@ -134,7 +134,7 @@ function addPizza(n, swap) {
 }
 
 /* ---------- deal me the empty spots: your own picks stay where they are ---------- */
-const spot = { cheap: true };
+const spot = { cheap: false };
 let lastDeal = null, justAdded = [];
 function dealSpots(n) {
   const k = n.count - n.line.length;
@@ -144,24 +144,22 @@ function dealSpots(n) {
 function dealNow(n) {
   const added = fill(n, dealPool(), spot.cheap);
   if (!added.length) return toast('Nothing matches those filters. Loosen one and try again.');
-  lastDeal = { id: n.id, lines: added };
+  lastDeal = { id: n.id, lines: added, said: 'Dealt ' + plural(added.length, 'pizza') + (n.line.length < n.count ? '. Nothing else matched the filters.' : '.'), undo: () => { n.line = n.line.filter((l) => !added.includes(l)); lastDeal = null; touch(); } };
   justAdded = added;
   closeSheets();
   cue('deal');
   touch();
-  toast('Dealt ' + plural(added.length, 'pizza') + (n.line.length < n.count ? '. Nothing else matched the filters.' : '.'), () => { n.line = n.line.filter((l) => !added.includes(l)); touch(); });
 }
 const dealtOn = (n) => (lastDeal && lastDeal.id === n.id ? lastDeal.lines.filter((l) => n.line.includes(l)) : []);
 function dealAgain(n) {
   const old = dealtOn(n), before = [...n.line];
   n.line = n.line.filter((l) => !old.includes(l));
-  const added = fill(n, dealPool().filter((p) => !old.some((l) => l.id === p.id)), spot.cheap);
+  const added = fill(n, dealPool().filter((p) => !old.some((l) => l.id === p.id)), spot.cheap, Math.random, old.map((l) => pizzaOf(l, n)));
   if (!added.length) { n.line = before; return toast('There is nothing else that matches those filters.'); }
-  lastDeal = { id: n.id, lines: added };
+  lastDeal = { id: n.id, lines: added, said: 'Dealt again.', undo: () => { n.line = before; lastDeal = { id: n.id, lines: old }; touch(); } };
   justAdded = added;
   cue('deal');
   touch();
-  toast('Dealt again.', () => { n.line = before; lastDeal = { id: n.id, lines: old }; touch(); });
 }
 
 /* ---------- optimise: suggestions only, you accept each one ---------- */

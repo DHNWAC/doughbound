@@ -29,7 +29,7 @@ button { cursor: pointer; }
 
 /* top bar */
 #bar { position: sticky; top: 0; z-index: 20; height: 3.6rem; display: flex; align-items: center; gap: 1rem; padding: 0 1rem; background: var(--deep); border-bottom: 4px solid #0d0716; }
-.brand { display: flex; align-items: center; gap: 0.5rem; font: 400 2.1rem/1 'Jersey 10'; color: var(--cream); text-decoration: none; } .tomato { width: 1.9rem; }
+.brand { display: flex; align-items: center; gap: 0.5rem; font: 400 2.1rem/1 'Jersey 10'; color: var(--cream); text-decoration: none; } .logo { width: 2.75rem; height: 2.75rem; }
 #bar nav { display: flex; gap: 2px; margin: 0 auto; height: 100%; }
 #bar nav a { display: flex; align-items: center; gap: 0.45rem; padding: 0 0.85rem; color: var(--dim); text-decoration: none; font: 400 1.45rem/1 'Jersey 10'; white-space: nowrap; border-bottom: 5px solid transparent; border-top: 5px solid transparent; }
 #bar nav a:hover { color: var(--cream); background: var(--panel); } #bar nav a.on { color: var(--ember); background: var(--panel); border-bottom-color: var(--ember); }
@@ -211,6 +211,12 @@ dialog { border: 0; padding: 0; width: min(46rem, 94vw); max-height: 92vh; backg
 /* the website's front door */
 #door { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; overflow-y: auto; padding: 1rem; background: linear-gradient(#150c2299, #150c22e6), url(../art/kitchen.webp) center / cover, var(--night); }
 #door .paper { width: min(24rem, 100%); align-items: center; text-align: center; margin: auto; }
-#door .tomato { width: 4rem; height: 4rem; }
+#door .logo { width: 5.5rem; height: 5.5rem; }
 #door form { display: flex; flex-direction: column; gap: 0.7rem; width: 100%; text-align: left; }
 #door input { width: 100%; }
+
+/* Deal Me pop-up, and the note beside "Deal those again" */
+.dealpop { display: grid; grid-template-columns: 16rem minmax(0, 1fr); gap: 1.4rem; align-items: start; }
+.dealfilters { display: flex; flex-direction: column; gap: 0.8rem; }
+.dealtnote { display: inline-flex; align-items: center; gap: 0.6rem; background: var(--cream); color: var(--ink); clip-path: var(--step); padding: 0.3rem 0.5rem 0.4rem 0.8rem; font-weight: 600; }
+@media (max-width: 1000px) { .dealpop { grid-template-columns: minmax(0, 1fr); } }

@@ -76,10 +76,13 @@ run('a whole pizza night, picking every pizza, to the photo wall, and it survive
   assert.equal(await p.evaluate(() => S.nights.length), 2);
 });
 run('Deal Me keeps to its filters', async ({ page: p, button }) => {
-  await p.locator('#bar nav a', { hasText: 'Deal Me' }).click();
+  assert.equal(await p.locator('#bar nav a', { hasText: 'Deal Me' }).count(), 0, 'no tab');
+  await p.locator('#bar nav a', { hasText: 'Collection' }).click();
+  await p.locator('.hud').getByRole('button', { name: 'Deal me a pizza' }).click();
+  await p.waitForSelector('dialog[open] .dealpop');
   await p.selectOption('#ddiet', 'vegetarian'); await p.fill('#dwith', 'mushroom'); await p.fill('#dwithout', 'olives');
   for (let j = 0; j < 8; j++) {
-    await p.locator('.hud').getByRole('button', { name: 'Deal me a pizza' }).click();
+    await p.locator('dialog').getByRole('button', { name: j ? 'Deal another' : 'Deal me a pizza' }).click();
     assert.ok(await p.evaluate(() => { const x = by(dealer.id); return diet(x).vegetarian && mentions(x, 'mushroom') && !mentions(x, 'olives'); }));
   }
   await button('Add to a night').click(); await button('Pick the pizzas').click();
@@ -243,7 +246,7 @@ run('keyboard only: open a card, walk the dialog, get back to where you were', a
   await p.keyboard.press('Enter'); await p.waitForSelector('dialog[open]'); assert.equal(await p.locator('#sheettitle').innerText(), name);
   for (let j = 0; j < 25; j++) await p.keyboard.press('Tab'); assert.ok(await p.evaluate(() => document.activeElement === document.body || dlg.contains(document.activeElement)));
   await p.keyboard.press('Escape'); await p.waitForFunction(() => !dlg.open); assert.equal(await p.evaluate(() => document.activeElement.textContent), name);
-  await p.evaluate(() => show('home')); await p.locator('.sign').first().focus(); await p.keyboard.press('Enter'); await p.waitForFunction(() => route.name === 'deal');
+  await p.evaluate(() => show('home')); await p.locator('.sign').first().focus(); await p.keyboard.press('Enter'); await p.waitForSelector('dialog[open] .dealpop');
 });
 /* Nothing may stick out sideways, overlap the bar or lose its label, at any size, with big text too. */
 for (const [w, h, big] of [[1920, 1080], [1366, 768], [1280, 720], [1280, 720, true], [1024, 700], [700, 900]]) run(`every page fits at ${w} by ${h}${big ? ' with big text' : ''}`, async ({ page: p }) => {

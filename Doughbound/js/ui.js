@@ -188,6 +188,8 @@ function show(name, a = '', b = '', { keep = false, push = true } = {}) {
   /* names used by older links */
   if (name === 'ledger') name = 'prices';
   if (name === 'prices' && store.guest) name = 'home';
+  /* Deal Me is a pop-up over the Collection now; older links still find it */
+  if (name === 'deal') { show('collection', '', '', { push }); return dealMe(); }
   if (name === 'journal') [name, a] = [a === 'freezer' || a === 'batches' ? 'lab' : 'nights', a || 'bakes'];
   if (name === 'lab') a = undefined;
   if (!views[name]) name = 'home';
@@ -218,14 +220,15 @@ function fromHash() {
 }
 addEventListener('popstate', fromHash);
 
-const NAV = [['home', 'Kitchen', 'home'], ['collection', 'Collection', 'cards'], ['deal', 'Deal Me', 'deal'], ['nights', 'Pizza Nights', 'nights'], ['lab', 'Dough Lab', 'dough'], ['maker', 'Pizza Maker', 'pizza']];
+const NAV = [['home', 'Kitchen', 'home'], ['collection', 'Collection', 'cards'], ['nights', 'Pizza Nights', 'nights'], ['lab', 'Dough Lab', 'dough'], ['maker', 'Pizza Maker', 'pizza']];
 const SAVE_WORDS = { opening: '', saving: 'Saving', saved: 'Saved', full: 'Not saved', off: 'Not saving', clash: 'Open twice', guest: 'Guest, not saved' };
 function drawBar() {
-  render($('#bar'), () => html`<a class="brand" href="#home" aria-label="Doughbound, back to the kitchen"${on(() => show('home'))}>${tomato()}<span>Doughbound</span></a>
+  render($('#bar'), () => html`<a class="brand" href="#home" aria-label="Doughbound, back to the kitchen"${on(() => show('home'))}>${ginoFace()}<span>Doughbound</span></a>
     <nav aria-label="Main">${NAV.map(([k, t, ic]) => html`<a href="#${k}" class="${route.name === k ? 'on' : ''}" ${route.name === k ? raw('aria-current="page"') : ''}${on(() => show(k))}>${icon(ic)}<span>${t}</span></a>`)}</nav>
     <div class="tools"><span id="savestate" role="status" class="${store.state}">${SAVE_WORDS[store.state]}</span>${soundBtn()}${iconBtn('gear', 'Settings', settings)}</div>`);
 }
-const tomato = () => raw('<svg viewBox="0 0 22 22" class="tomato" aria-hidden="true"><path fill="#e44c39" d="M4 6h14v2h3v8h-3v3h-3v2H7v-2H4v-3H1V8h3z"/><path fill="#ff8b54" d="M5 8h3v2H6v3H4V9h1z"/><path fill="#6cc47f" d="M10 1h3v3h5v2h-3v3h-3V7H9v3H6V7H3V5h7z"/></svg>');
+/* Gino in pixels, drawn by hand at 22 by 22 (tools/logo.py) */
+const ginoFace = () => raw('<svg viewBox="0 0 22 22" class="logo" shape-rendering="crispEdges" aria-hidden="true"><path fill="#2a1730" d="M6 0h4v1h-4zM12 0h4v1h-4zM4 1h2v1h-2zM10 1h2v1h-2zM16 1h2v1h-2zM3 2h1v1h-1zM18 2h1v1h-1zM3 3h1v1h-1zM18 3h1v1h-1zM3 4h1v1h-1zM18 4h1v1h-1zM4 5h1v1h-1zM17 5h1v1h-1zM4 6h1v1h-1zM17 6h1v1h-1zM4 7h1v1h-1zM17 7h1v1h-1zM3 8h1v1h-1zM18 8h1v1h-1zM2 9h1v1h-1zM19 9h1v1h-1zM2 10h1v1h-1zM6 10h2v1h-2zM14 10h2v1h-2zM19 10h1v1h-1zM1 11h1v1h-1zM6 11h2v1h-2zM14 11h2v1h-2zM20 11h1v1h-1zM1 12h1v1h-1zM20 12h1v1h-1zM1 13h1v1h-1zM20 13h1v1h-1zM1 14h1v1h-1zM20 14h1v1h-1zM1 15h1v1h-1zM20 15h1v1h-1zM2 16h1v1h-1zM19 16h1v1h-1zM2 17h1v1h-1zM19 17h1v1h-1zM3 18h1v1h-1zM18 18h1v1h-1zM4 19h1v1h-1zM17 19h1v1h-1zM4 20h1v1h-1zM17 20h1v1h-1zM5 21h12v1h-12z"/><path fill="#fffaf2" d="M6 1h4v1h-4zM12 1h4v1h-4zM4 2h14v1h-14zM4 3h13v1h-13zM4 4h12v1h-12zM6 5h9v1h-9zM5 6h11v1h-11z"/><path fill="#d5cbe0" d="M17 3h1v1h-1zM16 4h2v1h-2zM5 5h1v1h-1zM15 5h2v1h-2zM16 6h1v1h-1zM5 7h12v1h-12z"/><path fill="#f8e4bf" d="M4 8h14v1h-14zM3 9h2v1h-2zM8 9h6v1h-6zM17 9h2v1h-2zM3 10h3v1h-3zM8 10h6v1h-6zM16 10h3v1h-3zM2 11h4v1h-4zM8 11h2v1h-2zM12 11h2v1h-2zM16 11h4v1h-4zM2 12h2v1h-2zM6 12h3v1h-3zM13 12h3v1h-3zM18 12h2v1h-2zM2 13h1v1h-1zM4 13h3v1h-3zM15 13h3v1h-3zM19 13h1v1h-1zM2 14h1v1h-1zM19 14h1v1h-1zM2 15h2v1h-2zM10 15h2v1h-2zM18 15h2v1h-2zM4 16h14v1h-14z"/><path fill="#6a3720" d="M5 9h3v1h-3zM14 9h3v1h-3zM3 13h1v1h-1zM7 13h3v1h-3zM12 13h3v1h-3zM18 13h1v1h-1zM3 14h16v1h-16zM4 15h5v1h-5zM13 15h5v1h-5z"/><path fill="#ef9a86" d="M10 11h2v1h-2zM4 12h2v1h-2zM9 12h4v1h-4zM16 12h2v1h-2zM10 13h2v1h-2z"/><path fill="#e3bf8d" d="M9 15h1v1h-1zM12 15h1v1h-1zM3 16h1v1h-1zM18 16h1v1h-1z"/><path fill="#e8432f" d="M3 17h16v1h-16zM5 18h12v1h-12zM9 19h4v1h-4zM10 20h2v1h-2z"/><path fill="#a92a22" d="M4 18h1v1h-1zM17 18h1v1h-1zM7 19h2v1h-2zM13 19h2v1h-2zM9 20h1v1h-1zM12 20h1v1h-1z"/><path fill="#2f6b45" d="M5 19h2v1h-2zM15 19h2v1h-2zM5 20h4v1h-4zM13 20h4v1h-4z"/></svg>');
 /* A line across the top that stays until the problem is gone. */
 function drawAlarm() {
   const box = $('#alarm'), st = store.state;
